@@ -4,6 +4,7 @@ artificial_turf.repair,1,5-module,repair,artificial-turf-installer,2026-12-28,4,
 basement_waterproofing.installation,2,5-module,installation,basement-waterproofing,2026-12-28,3,3,4,4,4,3,13,CC-BY-4.0
 basement_waterproofing.repair,2,5-module,repair,basement-waterproofing,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 bathroom.renovation,3,5-module,renovation,bathroom-remodeler,2026-12-28,3,3,3,6,4,3,15,CC-BY-4.0
+chimney.repair,1,5-module,repair,chimney-repair,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 concrete.installation,2,5-module,installation,concrete-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 concrete.repair,2,5-module,repair,concrete-contractor,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 deck.installation,3,5-module,installation,deck-builder,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
@@ -32,12 +33,14 @@ kitchen.renovation,3,5-module,renovation,kitchen-remodeler,2026-12-28,3,3,3,6,4,
 landscaping.installation,3,5-module,installation,landscaping-contractor,2026-12-28,3,3,3,4,4,3,11,CC-BY-4.0
 landscaping.maintenance,2,5-module,maintenance,landscaping-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 lawn_mowing.maintenance,1,5-module,maintenance,lawn-mowing,2026-12-28,4,3,7,5,6,4,7,CC-BY-4.0
+mold_remediation.repair,1,5-module,repair,mold-remediation,2026-12-28,3,3,2,4,4,3,9,CC-BY-4.0
 plumbing.repair,2,5-module,repair,plumber,2026-12-28,3,3,2,5,4,3,10,CC-BY-4.0
 plumbing.replacement,2,5-module,replacement,plumber,2026-12-28,3,3,2,6,4,4,10,CC-BY-4.0
 residential_solar.installation,2,5-module,installation,solar-installer,2026-12-28,3,3,3,5,4,3,7,CC-BY-4.0
 roof.repair,2,5-module,repair,roofer,2026-12-28,3,3,2,5,4,3,6,CC-BY-4.0
 roof.replacement,3,5-module,replacement,roofer,2026-12-28,3,3,3,7,4,3,3,CC-BY-4.0
 roofing_insulation.installation,1,5-module,installation,attic-insulation,2026-12-28,4,4,6,6,6,5,12,CC-BY-4.0
+septic_system.repair,1,5-module,repair,septic-system-replacement,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 siding.repair,2,5-module,repair,siding-contractor,2026-12-28,3,3,2,4,4,3,10,CC-BY-4.0
 siding.replacement,2,5-module,replacement,siding-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 swimming_pool.installation,2,5-module,installation,pool-builder,2026-12-28,3,3,3,5,4,3,10,CC-BY-4.0

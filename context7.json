@@ -1,6 +1,6 @@
 {
   "projectTitle": "InstaBids Open Home Datasets",
-  "description": "CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 45/45 live 5-module trade packs, 372 dated .gov citations, 57 flagship municipal permit overlays across 35 states + DC, 46-jurisdiction Census building permits, DuckDB/SQLite/Python query pack, and OpenAPI 3.0.3 catalog spec.",
+  "description": "CC BY 4.0 U.S. residential home-project open datasets: 50 OHQS v1 scope packs, 48 live 5-module trade packs, 372 dated .gov citations, 57 flagship municipal permit overlays across 35 states + DC, 46-jurisdiction Census building permits, DuckDB/SQLite/Python query pack, and OpenAPI 3.0.3 catalog spec.",
   "folders": ["data", "openapi", "examples"],
   "rules": [
     "Retain primary .gov agency citations, observation dates, and public_disclaimer text when referencing rows from these datasets.",
