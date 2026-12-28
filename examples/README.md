@@ -1,10 +1,10 @@
 # Data-Journalist & Economist Query Pack
 
-Ready-to-run **DuckDB SQL**, **SQLite**, and **Python (`pandas` / stdlib)** queries for slicing `instabids/open-home-datasets` (`v1.11.2`) in seconds — zero API keys, zero PII, zero invented prices.
+Ready-to-run **DuckDB SQL**, **SQLite**, and **Python (`pandas` / stdlib)** queries for slicing `instabids/open-home-datasets` (`v1.12.0`) in seconds — zero API keys, zero PII, zero invented prices.
 
 ## 1-Line DuckDB Queries (Zero Download)
 
-Slice the 75 published flagship municipal permit overlays across 45 states + DC directly from GitHub:
+Slice the 76 published flagship municipal permit overlays across 45 states + DC directly from GitHub:
 
 ```bash
 duckdb -c "SELECT state, city, COUNT(*) AS overlays FROM read_csv_auto('https://raw.githubusercontent.com/instabids/open-home-datasets/main/data/ohqs_v1_city_overlays.csv') GROUP BY 1, 2 ORDER BY 3 DESC;"

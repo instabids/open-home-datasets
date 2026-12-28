@@ -35,7 +35,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.11.2"
+    assert dp["version"] == "1.12.0"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -49,6 +49,18 @@ def main() -> int:
     with (ROOT / "data/ohqs_v1_forms_catalog.csv").open(encoding="utf-8") as f:
         forms = list(csv.DictReader(f))
     assert len(forms) == 59
+    for row in forms:
+        assert row["complexity_tier"] in {"light", "standard", "heavy"}
+        assert row["permit_relevance"] in {"none", "conditional", "typical"}
+    forms_jsonl = [
+        json.loads(line)
+        for line in (ROOT / "data/ohqs_v1_forms_catalog.jsonl").read_text(encoding="utf-8").splitlines()
+        if line.strip()
+    ]
+    assert len(forms_jsonl) == 59
+    for rec in forms_jsonl:
+        assert rec.get("complexity_tier") in {"light", "standard", "heavy"}
+        assert rec.get("permit_relevance") in {"none", "conditional", "typical"}
 
     with (ROOT / "data/ohqs_v1_gov_packs.csv").open(encoding="utf-8") as f:
         gov_packs = list(csv.DictReader(f))
@@ -60,12 +72,16 @@ def main() -> int:
     for row in gov_sources:
         assert_https_gov(row["source_url"])
 
-    # Validate 75 flagship municipal permit overlays across 46 jurisdictions (45 states + DC)
+    # Validate 76 flagship municipal permit overlays across 46 jurisdictions (45 states + DC)
     co_raw = (ROOT / "data/ohqs_v1_city_overlays.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", co_raw), "Dollar figure found in city overlays"
     co = json.loads(co_raw)
-    assert co["total_overlays"] == 75 and len(co["overlays"]) == 75
+    assert co["total_overlays"] == 76 and len(co["overlays"]) == 76
     assert len({o["state"] for o in co["overlays"]}) == 46
+    assert len({(o["city"], o["state"]) for o in co["overlays"]}) == 62
+    ov_ids = {o["overlay_id"] for o in co["overlays"]}
+    assert "fl-tampa__work-exempt-and-express-permits" in ov_ids
+    assert "az-phoenix__work-exempt-from-permit-building-and-electrical" not in ov_ids
     assert sum(1 for o in co["overlays"] if o["city"] == "Lighthouse Point" and o["state"] == "FL") == 8
     assert sum(1 for o in co["overlays"] if o["city"] == "Austin" and o["state"] == "TX") == 3
     assert sum(1 for o in co["overlays"] if o["city"] == "Seattle" and o["state"] == "WA") == 4
@@ -81,13 +97,13 @@ def main() -> int:
 
     with (ROOT / "data/ohqs_v1_city_overlays.csv").open(encoding="utf-8") as f:
         co_csv = list(csv.DictReader(f))
-    assert len(co_csv) == 75
+    assert len(co_csv) == 76
     co_jsonl = [
         json.loads(line)
         for line in (ROOT / "data/ohqs_v1_city_overlays.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(co_jsonl) == 75
+    assert len(co_jsonl) == 76
     assert {r["overlay_id"] for r in co_csv} == {o["overlay_id"] for o in co["overlays"]}
     assert {r["overlay_id"] for r in co_jsonl} == {o["overlay_id"] for o in co["overlays"]}
 
@@ -141,14 +157,14 @@ def main() -> int:
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    assert "cff-version: 1.2.0" in cff and 'version: "1.11.2"' in cff and "CC-BY-4.0" in cff
+    assert "cff-version: 1.2.0" in cff and 'version: "1.12.0"' in cff and "CC-BY-4.0" in cff
     assert (ROOT / "CONTRIBUTING.md").is_file()
     assert (ROOT / "examples/queries_duckdb.sql").is_file()
     assert (ROOT / "examples/queries_sqlite.sql").is_file()
     assert (ROOT / "examples/run_sqlite_examples.py").is_file()
     assert (ROOT / "examples/analyze_pandas.py").is_file()
 
-    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=75 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.11.2")
+    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=76 cities=62 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.12.0")
     return 0
 
 

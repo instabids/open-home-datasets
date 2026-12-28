@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.11.2",
+  "version": "1.12.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -21,15 +21,15 @@
       "name": "ohqs_v1_forms_catalog_csv",
       "path": "data/ohqs_v1_forms_catalog.csv",
       "format": "csv",
-      "bytes": 4575,
-      "hash": "sha256:c31e717b33221fff9627f96075d9472ff53ce5840282e9a528314a296a922264"
+      "bytes": 5697,
+      "hash": "sha256:a84ddf4d35c8ce02a2d63eacf4f751c843cab877fbf78f44f3d823034a7767b5"
     },
     {
       "name": "ohqs_v1_forms_catalog_jsonl",
       "path": "data/ohqs_v1_forms_catalog.jsonl",
       "format": "jsonl",
-      "bytes": 11224,
-      "hash": "sha256:2eb142f28499e8767068db4fdff5f06d03d4261839637c83f677f48b2efb7187"
+      "bytes": 17528,
+      "hash": "sha256:b48eefdd6eeb27bba00609bdd3cd4a2695014c989a9e87e6405b8829b7c79b66"
     },
     {
       "name": "ohqs_v1_gov_packs_csv",
@@ -70,22 +70,22 @@
       "name": "ohqs_v1_city_overlays_json",
       "path": "data/ohqs_v1_city_overlays.json",
       "format": "json",
-      "bytes": 302750,
-      "hash": "sha256:d74dbd0e21f28bc7663caf1f0fe62c36cee01edaf6cea844ae7ab3c82357bb5c"
+      "bytes": 308372,
+      "hash": "sha256:ad58ecb35f8ad5db7fcba89fab9cfd62e34a0ac87281c67309c4dfe932128831"
     },
     {
       "name": "ohqs_v1_city_overlays_csv",
       "path": "data/ohqs_v1_city_overlays.csv",
       "format": "csv",
-      "bytes": 122711,
-      "hash": "sha256:f25f620c2f0f3283e9453250b827b7ee6c612e1f14e1c389b6d84b5fec283568"
+      "bytes": 28316,
+      "hash": "sha256:17ed0378da18865c213a36515e2de41d72a0d513675329349d6366c53eceed4f"
     },
     {
       "name": "ohqs_v1_city_overlays_jsonl",
       "path": "data/ohqs_v1_city_overlays.jsonl",
       "format": "jsonl",
-      "bytes": 270143,
-      "hash": "sha256:3b78fad4777c53692447b9eaf1c81bce8ef9a6b7643632e2f3444378cd83cc97"
+      "bytes": 275208,
+      "hash": "sha256:dd40afbf7e7645520f680733635106e40db95c2894923b5c15185c2c57bcf4f7"
     },
     {
       "name": "ohqs-v1-five-module-packs-json",
@@ -94,8 +94,8 @@
       "path": "data/ohqs_v1_five_module_packs.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 1380897,
-      "hash": "sha256:6260071db0e21ac8fcee6e8b58888d8d33f308d690c3ed3aa3e6ed9ff4c71b76"
+      "bytes": 1385167,
+      "hash": "sha256:a269859ec6f69803000f425b2b05acd7bcfa53c6928c791cf8b458dccd03609f"
     },
     {
       "name": "ohqs-v1-five-module-packs-csv",
@@ -104,8 +104,8 @@
       "path": "data/ohqs_v1_five_module_packs.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 5748,
-      "hash": "sha256:3697c35091af73db18cceffe58848e645fdca8210ca6715e101ecb6d5fc49351"
+      "bytes": 6681,
+      "hash": "sha256:2e4bbf745c9db8207560f820d88ecb6a2fa9179f53b02889775e5dc3d03265c8"
     },
     {
       "name": "ohqs-v1-five-module-packs-jsonl",
@@ -114,9 +114,9 @@
       "path": "data/ohqs_v1_five_module_packs.jsonl",
       "format": "jsonl",
       "mediatype": "application/x-ndjson",
-      "bytes": 1052448,
-      "hash": "sha256:6f49acc0a630d5ab75ac8b492c4f5d74d8ef0dd4638886651ac7f83bc5037d18"
+      "bytes": 1056034,
+      "hash": "sha256:96116e83fbee5f2f73b558a02c1d18ebe1c8a321f6b056c2c8658940a5636a3b"
     }
   ],
-  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 59 OHQS v1 scope packs, 57 live 5-module trade packs, 372 dated .gov references, 75 flagship municipal permit overlays across 45 states + DC (61 cities), 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
+  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 59 OHQS v1 scope packs, 57 live 5-module trade packs, 372 dated .gov references, 76 flagship municipal permit overlays across 45 states + DC (62 cities), 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
 }
