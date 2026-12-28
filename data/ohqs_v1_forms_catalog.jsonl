@@ -1,3 +1,4 @@
+{"pack_id": "appliance.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "appliance-repair", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "artificial_turf.installation", "pack_version": 1, "job_mode": "installation", "trade_slug": "artificial-turf-installer", "reviewed_on": "2026-12-28", "question_count": 6, "license": "CC-BY-4.0"}
 {"pack_id": "artificial_turf.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "artificial-turf-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "basement_waterproofing.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "basement-waterproofing", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
@@ -6,6 +7,7 @@
 {"pack_id": "chimney.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "chimney-repair", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "concrete.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "concrete-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "concrete.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "concrete-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "countertop.installation", "pack_version": 1, "job_mode": "installation", "trade_slug": "countertop-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "deck.installation", "pack_version": 3, "job_mode": "installation", "trade_slug": "deck-builder", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "deck.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "deck-builder", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "drywall.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "drywall-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
@@ -23,6 +25,7 @@
 {"pack_id": "garage_door.replacement", "pack_version": 2, "job_mode": "replacement", "trade_slug": "garage-door-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "gutter.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "gutter-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "gutter.replacement", "pack_version": 2, "job_mode": "replacement", "trade_slug": "gutter-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "handyman.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "handyman", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "hvac.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "hvac", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "hvac.replacement", "pack_version": 3, "job_mode": "replacement", "trade_slug": "hvac", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "insulation.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "insulation-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
@@ -33,6 +36,7 @@
 {"pack_id": "landscaping.maintenance", "pack_version": 2, "job_mode": "maintenance", "trade_slug": "landscaping-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "lawn_mowing.maintenance", "pack_version": 1, "job_mode": "maintenance", "trade_slug": "lawn-mowing", "reviewed_on": "2026-12-28", "question_count": 6, "license": "CC-BY-4.0"}
 {"pack_id": "mold_remediation.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "mold-remediation", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "pest_control.maintenance", "pack_version": 1, "job_mode": "maintenance", "trade_slug": "pest-control", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "plumbing.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "plumber", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "plumbing.replacement", "pack_version": 2, "job_mode": "replacement", "trade_slug": "plumber", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "residential_solar.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "solar-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
@@ -45,6 +49,7 @@
 {"pack_id": "swimming_pool.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "pool-builder", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "swimming_pool.renovation", "pack_version": 1, "job_mode": "renovation", "trade_slug": "pool-builder", "reviewed_on": "2026-12-28", "question_count": 3, "license": "CC-BY-4.0"}
 {"pack_id": "tree_service.maintenance", "pack_version": 3, "job_mode": "maintenance", "trade_slug": "tree-service", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "water_damage_restoration.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "water-damage-restoration", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "water_heater.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "water-heater-contractor", "reviewed_on": "2026-12-27", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "water_heater.replacement", "pack_version": 1, "job_mode": "replacement", "trade_slug": "water-heater-contractor", "reviewed_on": "2026-12-27", "question_count": 3, "license": "CC-BY-4.0"}
 {"pack_id": "windows_and_doors.replacement", "pack_version": 2, "job_mode": "replacement", "trade_slug": "window-replacement", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}

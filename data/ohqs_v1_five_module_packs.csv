@@ -1,4 +1,5 @@
 pack_id,pack_version,blueprint_version,job_mode,trade_public_slug,reviewed_on,variants_count,photos_count,site_measurements_count,scope_items_count,questions_count,exclusions_count,sources_count,license
+appliance.repair,1,5-module,repair,appliance-repair,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 artificial_turf.installation,1,5-module,installation,artificial-turf-installer,2026-12-28,4,4,7,6,6,5,9,CC-BY-4.0
 artificial_turf.repair,1,5-module,repair,artificial-turf-installer,2026-12-28,4,3,4,4,4,4,8,CC-BY-4.0
 basement_waterproofing.installation,2,5-module,installation,basement-waterproofing,2026-12-28,3,3,4,4,4,3,13,CC-BY-4.0
@@ -7,6 +8,7 @@ bathroom.renovation,3,5-module,renovation,bathroom-remodeler,2026-12-28,3,3,3,6,
 chimney.repair,1,5-module,repair,chimney-repair,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 concrete.installation,2,5-module,installation,concrete-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 concrete.repair,2,5-module,repair,concrete-contractor,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
+countertop.installation,1,5-module,installation,countertop-installer,2026-12-28,3,3,2,4,4,2,7,CC-BY-4.0
 deck.installation,3,5-module,installation,deck-builder,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 deck.repair,2,5-module,repair,deck-builder,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 drywall.installation,2,5-module,installation,drywall-contractor,2026-12-28,3,3,2,4,4,3,8,CC-BY-4.0
@@ -24,6 +26,7 @@ garage_door.repair,1,5-module,repair,garage-door-installer,2026-12-28,3,2,2,4,3,
 garage_door.replacement,2,5-module,replacement,garage-door-installer,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 gutter.repair,2,5-module,repair,gutter-installer,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 gutter.replacement,2,5-module,replacement,gutter-installer,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
+handyman.repair,1,5-module,repair,handyman,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 hvac.repair,2,5-module,repair,hvac,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 hvac.replacement,3,5-module,replacement,hvac,2026-12-28,3,3,3,6,4,3,9,CC-BY-4.0
 insulation.installation,2,5-module,installation,insulation-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
@@ -34,6 +37,7 @@ landscaping.installation,3,5-module,installation,landscaping-contractor,2026-12-
 landscaping.maintenance,2,5-module,maintenance,landscaping-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 lawn_mowing.maintenance,1,5-module,maintenance,lawn-mowing,2026-12-28,4,3,7,5,6,4,7,CC-BY-4.0
 mold_remediation.repair,1,5-module,repair,mold-remediation,2026-12-28,3,3,2,4,4,3,9,CC-BY-4.0
+pest_control.maintenance,1,5-module,maintenance,pest-control,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 plumbing.repair,2,5-module,repair,plumber,2026-12-28,3,3,2,5,4,3,10,CC-BY-4.0
 plumbing.replacement,2,5-module,replacement,plumber,2026-12-28,3,3,2,6,4,4,10,CC-BY-4.0
 residential_solar.installation,2,5-module,installation,solar-installer,2026-12-28,3,3,3,5,4,3,7,CC-BY-4.0
@@ -46,4 +50,5 @@ siding.replacement,2,5-module,replacement,siding-contractor,2026-12-28,3,3,3,4,4
 swimming_pool.installation,2,5-module,installation,pool-builder,2026-12-28,3,3,3,5,4,3,10,CC-BY-4.0
 swimming_pool.renovation,1,5-module,renovation,pool-builder,2026-12-28,3,2,3,4,3,3,8,CC-BY-4.0
 tree_service.maintenance,3,5-module,maintenance,tree-service,2026-12-28,3,3,3,4,4,3,5,CC-BY-4.0
+water_damage_restoration.repair,1,5-module,repair,water-damage-restoration,2026-12-28,3,3,2,4,4,3,8,CC-BY-4.0
 windows_and_doors.replacement,2,5-module,replacement,window-replacement,2026-12-28,3,3,4,4,4,3,12,CC-BY-4.0
