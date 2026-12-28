@@ -21,10 +21,10 @@ def run_with_pandas() -> None:
     print("=== Top 10 Included Jurisdictions by 2025 Single-Family Permits (46 jurisdictions; not 50-state total) ===")
     print(permits.sort_values("single_family_units", ascending=False)[["jurisdiction", "single_family_units", "permitted_units", "sf_share_pct"]].head(10).to_string(index=False))
 
-    print("\n=== Published Flagship Municipal Permit Overlays by City (47 total across 26 states) ===")
+    print("\n=== Published Flagship Municipal Permit Overlays by City (53 total across 32 states) ===")
     print(overlays.groupby(["state", "city"])["overlay_id"].count().reset_index(name="overlays").sort_values(["overlays", "state"], ascending=[False, True]).to_string(index=False))
 
-    print("\n=== Published 5-Module Trade Packs Summary (40 live packs) ===")
+    print("\n=== Published 5-Module Trade Packs Summary (45/45 live packs) ===")
     print(five_mod[["pack_id", "variants_count", "photos_count", "site_measurements_count", "scope_items_count", "exclusions_count"]].to_string(index=False))
 
 

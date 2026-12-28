@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -70,53 +70,53 @@
       "name": "ohqs_v1_city_overlays_json",
       "path": "data/ohqs_v1_city_overlays.json",
       "format": "json",
-      "bytes": 176762,
-      "hash": "sha256:d3844c469eb3ebee8daaefc717a81c4c69233b79b674b372faa2e661bbca993d"
+      "bytes": 199309,
+      "hash": "sha256:1c3118f6784dda412c7383ce88e5cc64e6f1fb561fffb4fc57e5e5986cff689f"
     },
     {
       "name": "ohqs_v1_city_overlays_csv",
       "path": "data/ohqs_v1_city_overlays.csv",
       "format": "csv",
-      "bytes": 71097,
-      "hash": "sha256:00de0920a422daaf55b6b139d34b228d4df82bda1242bcdfc299cae41851d103"
+      "bytes": 80220,
+      "hash": "sha256:3b81d4cf9f114145bbe1aeaf94a9d9dfe1dd882d296abce7dba236a2dd6497df"
     },
     {
       "name": "ohqs_v1_city_overlays_jsonl",
       "path": "data/ohqs_v1_city_overlays.jsonl",
       "format": "jsonl",
-      "bytes": 157179,
-      "hash": "sha256:c2d6c325af02eb04c7af07b228729898cffbac1d9af75b77ff94484713fdcb19"
+      "bytes": 177226,
+      "hash": "sha256:e9e6cb185b002fc85f4b6c1f6be83449ebab0f19866e327399c327ce02121f6f"
     },
     {
       "name": "ohqs-v1-five-module-packs-json",
       "title": "OHQS v1 Live 5-Module Trade Packs (JSON)",
-      "description": "40 published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions.",
+      "description": "45 published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions.",
       "path": "data/ohqs_v1_five_module_packs.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 987244,
-      "hash": "sha256:599b8fe9396789722d56df9e6c0f786e7cc50042931438e62f5a1b3a2ae23d7f"
+      "bytes": 1104093,
+      "hash": "sha256:108eefbca52d9153dc26b6c08ca1c6968347d8bfbc08279a4174d98ed73e1ccd"
     },
     {
       "name": "ohqs-v1-five-module-packs-csv",
       "title": "OHQS v1 Live 5-Module Trade Packs Summary (CSV)",
-      "description": "Summary metrics across the 40 published 5-module OHQS v1 trade packs.",
+      "description": "Summary metrics across the 45 published 5-module OHQS v1 trade packs.",
       "path": "data/ohqs_v1_five_module_packs.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "bytes": 4071,
-      "hash": "sha256:0056b7ce0b3564fb3dfc07f44ca1516fb4b78e6406ef2ef776cc2c6370a21e3b"
+      "bytes": 4561,
+      "hash": "sha256:3ab056f295fc8d87f4b354ac995793c098247c053f1c74e8bdc984f81b7e89e8"
     },
     {
       "name": "ohqs-v1-five-module-packs-jsonl",
       "title": "OHQS v1 Live 5-Module Trade Packs (JSONL)",
-      "description": "Line-delimited JSON records for the 40 published 5-module OHQS v1 trade packs.",
+      "description": "Line-delimited JSON records for the 45 published 5-module OHQS v1 trade packs.",
       "path": "data/ohqs_v1_five_module_packs.jsonl",
       "format": "jsonl",
       "mediatype": "application/x-ndjson",
-      "bytes": 750850,
-      "hash": "sha256:b6948517e43809099a031c2bfe9675d3237744329e684b34334c9e6dbd61f5ae"
+      "bytes": 839776,
+      "hash": "sha256:2d7ddf40493f6c3764c6c71adcca876fe29e40fdf9bf0094ace0837ffb5207cb"
     }
   ],
-  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 40 live 5-module trade packs, 372 dated .gov references, 47 flagship municipal permit overlays across 26 states, 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
+  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 45/45 live 5-module trade packs, 372 dated .gov references, 53 flagship municipal permit overlays across 32 states, 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
 }
