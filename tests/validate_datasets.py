@@ -35,7 +35,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.11.0"
+    assert dp["version"] == "1.11.1"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -91,9 +91,19 @@ def main() -> int:
     assert {r["overlay_id"] for r in co_csv} == {o["overlay_id"] for o in co["overlays"]}
     assert {r["overlay_id"] for r in co_jsonl} == {o["overlay_id"] for o in co["overlays"]}
 
-    # Validate 57 published 5-module trade packs (JSON + CSV + JSONL parity)
+    # Validate 57 published 5-module trade packs (JSON + CSV + JSONL parity + P0 physical safety)
     fm_raw = (ROOT / "data/ohqs_v1_five_module_packs.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", fm_raw), "Dollar figure found in 5-module packs"
+    unsafe_media = re.compile(
+        r"open\s+(?:only\s+)?the\s+(?:hinged\s+)?(?:outer\s+)?(?:hinged\s+)?(?:panel|breaker|door)"
+        r"|open\s+the\s+panel|open\s+the\s+breaker|inside\s+the\s+breaker|remove\s+the\s+panel\s+cover"
+        r"|abra\s+(?:solo\s+)?la\s+puerta|abrir\s+el\s+panel|dentro\s+del\s+panel"
+        r"|walk\s+slowly\s+from\s+the\s+leak\s+origin\s+through\s+every\s+wet\s+room"
+        r"|recorra\s+lentamente\s+desde\s+el\s+origen\s+de\s+la\s+fuga\s+por\s+cada\s+habitaci",
+        re.I,
+    )
+    assert not unsafe_media.search(fm_raw), "Unsafe electrical/water photo or video prompt in 5-module packs"
+    assert "never step into standing water near outlets or appliances" in fm_raw
     fm = json.loads(fm_raw)
     assert fm["total_packs"] == 57 and len(fm["packs"]) == 57
     with (ROOT / "data/ohqs_v1_five_module_packs.csv").open(encoding="utf-8") as f:
@@ -122,14 +132,14 @@ def main() -> int:
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    assert "cff-version: 1.2.0" in cff and 'version: "1.11.0"' in cff and "CC-BY-4.0" in cff
+    assert "cff-version: 1.2.0" in cff and 'version: "1.11.1"' in cff and "CC-BY-4.0" in cff
     assert (ROOT / "CONTRIBUTING.md").is_file()
     assert (ROOT / "examples/queries_duckdb.sql").is_file()
     assert (ROOT / "examples/queries_sqlite.sql").is_file()
     assert (ROOT / "examples/run_sqlite_examples.py").is_file()
     assert (ROOT / "examples/analyze_pandas.py").is_file()
 
-    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=75 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.11.0")
+    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=75 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.11.1")
     return 0
 
 
