@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.11.1",
+  "version": "1.11.2",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -94,8 +94,8 @@
       "path": "data/ohqs_v1_five_module_packs.json",
       "format": "json",
       "mediatype": "application/json",
-      "bytes": 1379641,
-      "hash": "sha256:9aee0b8490b3ba5798df81d8b8017c8750dabba9a4965f3c8f845aeb2108b25b"
+      "bytes": 1380897,
+      "hash": "sha256:6260071db0e21ac8fcee6e8b58888d8d33f308d690c3ed3aa3e6ed9ff4c71b76"
     },
     {
       "name": "ohqs-v1-five-module-packs-csv",
@@ -114,8 +114,8 @@
       "path": "data/ohqs_v1_five_module_packs.jsonl",
       "format": "jsonl",
       "mediatype": "application/x-ndjson",
-      "bytes": 1051192,
-      "hash": "sha256:f200b3efd2725c46eae043bca70d4e70ef4a36b9e8b53885e3ba15fb080e2704"
+      "bytes": 1052448,
+      "hash": "sha256:6f49acc0a630d5ab75ac8b492c4f5d74d8ef0dd4638886651ac7f83bc5037d18"
     }
   ],
   "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 59 OHQS v1 scope packs, 57 live 5-module trade packs, 372 dated .gov references, 75 flagship municipal permit overlays across 45 states + DC (61 cities), 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."

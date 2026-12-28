@@ -1,4 +1,4 @@
--- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.11.1)
+-- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.11.2)
 -- Run locally from repo root: duckdb -c "<query>"
 -- Or query directly over HTTPS from GitHub raw URLs!
 

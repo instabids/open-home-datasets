@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/instabids/open-home-datasets"
 url: "https://instabids.ai/us/research/state-of-us-home-projects-2027"
 license: "CC-BY-4.0"
-version: "1.11.1"
+version: "1.11.2"
 date-released: "2026-12-28"
 keywords:
   - "open-home-quote-standard"
