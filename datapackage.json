@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -65,6 +65,27 @@
       "format": "jsonl",
       "bytes": 10211,
       "hash": "sha256:72b141abb559aa477bb4b055636fb02d5dfc6b9f386295e0d7b2669d97bca88f"
+    },
+    {
+      "name": "ohqs_v1_city_overlays_json",
+      "path": "data/ohqs_v1_city_overlays.json",
+      "format": "json",
+      "bytes": 35562,
+      "hash": "sha256:b45d1eb0892ecbb81a887b7daceb6153d059950029b89cb69ae04e77681285b3"
+    },
+    {
+      "name": "ohqs_v1_city_overlays_csv",
+      "path": "data/ohqs_v1_city_overlays.csv",
+      "format": "csv",
+      "bytes": 14505,
+      "hash": "sha256:13d3b0da88fed6c598f8b33a4a6fb2ff3353bb5a21bbc724901a62ca09dd7647"
+    },
+    {
+      "name": "ohqs_v1_city_overlays_jsonl",
+      "path": "data/ohqs_v1_city_overlays.jsonl",
+      "format": "jsonl",
+      "bytes": 18857,
+      "hash": "sha256:e1902ddc0028ec0d84d6a6084a3c964141bc3c6695fa69f9fd856a866d165a0d"
     }
   ]
 }

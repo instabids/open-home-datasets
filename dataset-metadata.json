@@ -6,13 +6,14 @@
       "name": "CC-BY-4.0"
     }
   ],
-  "subtitle": "47 bilingual home-project scope packs, 372 dated .gov source references, and 46-jurisdiction US Census 2025 building permits",
+  "subtitle": "47 bilingual home-project scope packs, 372 dated .gov citations, 12 flagship municipal permit overlays, and 46-jurisdiction US Census 2025 building permits",
   "keywords": [
     "housing",
     "construction",
     "government",
     "united states",
     "open data",
-    "json schema"
+    "json schema",
+    "building permits"
   ]
 }

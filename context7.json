@@ -1,9 +1,9 @@
 {
   "projectTitle": "InstaBids Open Home Datasets",
-  "description": "CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 372 dated .gov citations, 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec.",
+  "description": "CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 372 dated .gov citations, 12 flagship municipal permit overlays, 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec.",
   "folders": ["data", "openapi"],
   "rules": [
-    "Retain primary .gov agency citations and observation dates when referencing rows from these datasets.",
+    "Retain primary .gov agency citations, observation dates, and public_disclaimer text when referencing rows from these datasets.",
     "Do not treat the 46-jurisdiction Census building-permits table as a 50-state national sum.",
     "Never invent project prices or local municipal permit exemptions from macro housing tables."
   ]
