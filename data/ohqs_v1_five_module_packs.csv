@@ -38,10 +38,12 @@ foundation.repair,3,5-module,repair,heavy,typical,foundation-repair,2026-12-28,3
 french_drain.installation,1,5-module,installation,standard,conditional,french-drain-installation,2026-12-28,3,3,2,4,4,2,8,CC-BY-4.0
 garage_door.repair,1,5-module,repair,standard,conditional,garage-door-installer,2026-12-28,3,2,2,4,3,3,4,CC-BY-4.0
 garage_door.replacement,2,5-module,replacement,heavy,conditional,garage-door-installer,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
+gas_line.installation,1,5-module,installation,heavy,typical,gas-line-installation,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 gutter.repair,2,5-module,repair,light,none,gutter-installer,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 gutter.replacement,2,5-module,replacement,heavy,conditional,gutter-installer,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 gutter_guard.installation,1,5-module,installation,light,none,gutter-guard-installer,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 handyman.repair,1,5-module,repair,light,none,handyman,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
+home_addition.installation,1,5-module,installation,heavy,typical,home-addition-contractor,2026-12-28,3,3,1,4,4,2,10,CC-BY-4.0
 hvac.repair,2,5-module,repair,standard,conditional,hvac,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 hvac.replacement,3,5-module,replacement,heavy,typical,hvac,2026-12-28,3,3,3,6,4,3,9,CC-BY-4.0
 insulation.installation,2,5-module,installation,heavy,conditional,insulation-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
@@ -55,6 +57,7 @@ lawn_mowing.maintenance,1,5-module,maintenance,light,none,lawn-mowing,2026-12-28
 metal_roofing.installation,1,5-module,installation,heavy,typical,metal-roofing-contractor,2026-12-28,3,3,2,4,4,2,8,CC-BY-4.0
 mini_split.installation,1,5-module,installation,heavy,typical,mini-split-installer,2026-12-28,3,3,2,4,4,2,6,CC-BY-4.0
 mold_remediation.repair,1,5-module,repair,standard,none,mold-remediation,2026-12-28,3,3,2,4,4,3,9,CC-BY-4.0
+paver_patio.installation,1,5-module,installation,standard,conditional,paver-patio-contractor,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 pest_control.maintenance,1,5-module,maintenance,light,none,pest-control,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 plumbing.repair,2,5-module,repair,standard,conditional,plumber,2026-12-28,3,3,2,5,4,3,10,CC-BY-4.0
 plumbing.replacement,2,5-module,replacement,heavy,typical,plumber,2026-12-28,3,3,2,6,4,4,10,CC-BY-4.0
@@ -72,6 +75,7 @@ sewer_line.replacement,1,5-module,replacement,heavy,typical,sewer-line-contracto
 siding.repair,2,5-module,repair,standard,conditional,siding-contractor,2026-12-28,3,3,2,4,4,3,10,CC-BY-4.0
 siding.replacement,2,5-module,replacement,heavy,conditional,siding-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 slab_leak.repair,1,5-module,repair,standard,conditional,slab-leak-repair,2026-12-28,3,3,1,4,4,2,4,CC-BY-4.0
+solar_battery.installation,1,5-module,installation,heavy,typical,solar-battery-installer,2026-12-28,3,3,1,4,4,2,7,CC-BY-4.0
 spray_foam_insulation.installation,1,5-module,installation,heavy,conditional,spray-foam-insulation,2026-12-28,3,3,2,4,4,2,8,CC-BY-4.0
 sprinkler_system.installation,1,5-module,installation,standard,conditional,sprinkler-system-installer,2026-12-28,3,3,1,4,4,2,10,CC-BY-4.0
 sprinkler_system.repair,1,5-module,repair,light,none,sprinkler-system-installer,2026-12-28,3,3,1,4,4,2,7,CC-BY-4.0

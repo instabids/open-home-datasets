@@ -1,6 +1,6 @@
 # Data-Journalist & Economist Query Pack
 
-Ready-to-run **DuckDB SQL**, **SQLite**, and **Python (`pandas` / stdlib)** queries for slicing `instabids/open-home-datasets` (`v1.16.0`) in seconds — zero API keys, zero PII, zero invented prices.
+Ready-to-run **DuckDB SQL**, **SQLite**, and **Python (`pandas` / stdlib)** queries for slicing `instabids/open-home-datasets` (`v1.17.0`) in seconds — zero API keys, zero PII, zero invented prices.
 
 ## 1-Line DuckDB Queries (Zero Download)
 
