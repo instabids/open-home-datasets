@@ -32,15 +32,15 @@ configs:
 
 Structured, dated, primary-source open datasets for U.S. residential construction, remodeling scope standardization, municipal permit overlays, and building-permit activity. Compiled and maintained openly by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)) under **CC BY 4.0**.
 
-## Dataset Tables (`v1.4.0`)
+## Dataset Tables (`v1.5.0`)
 
 | File | Rows | Description | Primary Source / Reference |
 |---|---:|---|---|
 | `data/ohqs_v1_forms_catalog.csv` (`.jsonl`) | 47 | Complete catalog of all 47 published OHQS v1 trade × job-mode bilingual scope forms (152 questions total). | [instabids/open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) · [Live Coverage Matrix](https://instabids.ai/us/scope-checklists/coverage) |
-| `data/ohqs_v1_five_module_packs.json` (`.csv`, `.jsonl`) | 34 | Published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions. | [OHQS v1.4.0](https://github.com/instabids/open-home-quote-standard) |
+| `data/ohqs_v1_five_module_packs.json` (`.csv`, `.jsonl`) | 40 | Published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions. | [OHQS v1.5.0](https://github.com/instabids/open-home-quote-standard) |
 | `data/ohqs_v1_gov_packs.csv` | 44 | Pack-level structure metrics for the 44 OHQS v1 packs whose references are strictly dated HTTPS `.gov` URLs. | [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) |
 | `data/ohqs_v1_gov_sources.csv` (`.jsonl`) | 372 | Dated HTTPS `.gov` primary-source references bound to the 44 strict `.gov`-only OHQS v1 packs. | Primary federal, state, and municipal `.gov` agencies |
-| `data/ohqs_v1_city_overlays.json` (`.csv`, `.jsonl`) | 40 | Published flagship municipal permit overlays across 26 U.S. cities in 19 states grounded in dated official `.gov` / state statutory records (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 21 U.S. metros including Baltimore MD, Chicago IL, Boston MA, Cleveland OH, Boulder CO, Albuquerque NM, Charlotte NC, Corpus Christi TX, Portland OR, San Diego CA, San Antonio TX, Savannah GA, Green Bay WI, Lake Havasu City AZ), with SHA-256 capture hashes and verbatim public disclaimers. | Official municipal, county, and state permit offices (`2026-12-28`) · [OHQS v1.4.0](https://github.com/instabids/open-home-quote-standard) |
+| `data/ohqs_v1_city_overlays.json` (`.csv`, `.jsonl`) | 47 | Published flagship municipal permit overlays across 33 U.S. cities in 26 states grounded in dated official `.gov` / state statutory records (all 8 Lighthouse Point, FL trades; 4 Seattle, WA; 3 Austin, TX; 2 Las Vegas, NV; 2 Rochester, NY; plus 28 U.S. metros including Philadelphia PA, Baton Rouge LA, Columbia SC, Fargo ND, Norman OK, Conway AR, Hoover AL, Baltimore MD, Chicago IL, Boston MA, Cleveland OH, Boulder CO, Albuquerque NM, Charlotte NC, Corpus Christi TX, Portland OR, San Diego CA, San Antonio TX, Savannah GA, Green Bay WI, Lake Havasu City AZ), with SHA-256 capture hashes and verbatim public disclaimers. | Official municipal, county, and state permit offices (`2026-12-28`) · [OHQS v1.5.0](https://github.com/instabids/open-home-quote-standard) |
 | `data/us_building_permits_2025_46_jurisdictions.csv` (`.jsonl`) | 46 | U.S. Census Bureau 2025 Building Permits Survey totals (`permitted_units`, `single_family_units`) across 46 included U.S. jurisdictions (45 states + DC). | [U.S. Census Bureau](https://www.census.gov/construction/nrc/index.html) (read `2026-12-11`) · [2027 U.S. Home Projects Study](https://instabids.ai/us/research/state-of-us-home-projects-2027) · [2027 Permit Complexity & Code-Cliff Index](https://instabids.ai/us/research/2027-us-home-permit-complexity-and-code-cliff-index) |
 
 ## Scope, Methodology & Boundaries
@@ -69,7 +69,7 @@ python3 examples/analyze_pandas.py
 
 ## Machine-Readable Manifests
 
-- **Frictionless Data Package (`v1.4.0`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
+- **Frictionless Data Package (`v1.5.0`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
 - **Live Atom Feed (`instabids.ai`):** [instabids.ai/us/feed.xml](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
 - **Citation Metadata (CFF 1.2.0):** [`CITATION.cff`](CITATION.cff)
 - **Contribution Guidelines:** [`CONTRIBUTING.md`](CONTRIBUTING.md)

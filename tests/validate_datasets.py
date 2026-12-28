@@ -17,8 +17,9 @@ INCLUDED_JURISDICTIONS = {
     "VA", "VT", "WA", "WI", "WV", "WY",
 }
 OVERLAY_ALLOWED_STATES = {
-    "AZ", "CA", "CO", "FL", "GA", "IL", "MA", "MD", "MN", "NC",
-    "NM", "NV", "NY", "OH", "OR", "TX", "VA", "WA", "WI",
+    "AL", "AR", "AZ", "CA", "CO", "FL", "GA", "IL", "LA", "MA",
+    "MD", "MN", "NC", "ND", "NM", "NV", "NY", "OH", "OK", "OR",
+    "PA", "SC", "TX", "VA", "WA", "WI",
 }
 
 
@@ -38,7 +39,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.4.0"
+    assert dp["version"] == "1.5.0"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -63,12 +64,12 @@ def main() -> int:
     for row in gov_sources:
         assert_https_gov(row["source_url"])
 
-    # Validate 40 flagship municipal permit overlays across 19 states (JSON + CSV + JSONL parity)
+    # Validate 47 flagship municipal permit overlays across 26 states (JSON + CSV + JSONL parity)
     co_raw = (ROOT / "data/ohqs_v1_city_overlays.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", co_raw), "Dollar figure found in city overlays"
     co = json.loads(co_raw)
-    assert co["total_overlays"] == 40 and len(co["overlays"]) == 40
-    assert len({o["state"] for o in co["overlays"]}) == 19
+    assert co["total_overlays"] == 47 and len(co["overlays"]) == 47
+    assert len({o["state"] for o in co["overlays"]}) == 26
     assert sum(1 for o in co["overlays"] if o["city"] == "Lighthouse Point" and o["state"] == "FL") == 8
     assert sum(1 for o in co["overlays"] if o["city"] == "Austin" and o["state"] == "TX") == 3
     assert sum(1 for o in co["overlays"] if o["city"] == "Seattle" and o["state"] == "WA") == 4
@@ -84,30 +85,30 @@ def main() -> int:
 
     with (ROOT / "data/ohqs_v1_city_overlays.csv").open(encoding="utf-8") as f:
         co_csv = list(csv.DictReader(f))
-    assert len(co_csv) == 40
+    assert len(co_csv) == 47
     co_jsonl = [
         json.loads(line)
         for line in (ROOT / "data/ohqs_v1_city_overlays.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(co_jsonl) == 40
+    assert len(co_jsonl) == 47
     assert {r["overlay_id"] for r in co_csv} == {o["overlay_id"] for o in co["overlays"]}
     assert {r["overlay_id"] for r in co_jsonl} == {o["overlay_id"] for o in co["overlays"]}
 
-    # Validate 34 published 5-module trade packs (JSON + CSV + JSONL parity)
+    # Validate 40 published 5-module trade packs (JSON + CSV + JSONL parity)
     fm_raw = (ROOT / "data/ohqs_v1_five_module_packs.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", fm_raw), "Dollar figure found in 5-module packs"
     fm = json.loads(fm_raw)
-    assert fm["total_packs"] == 34 and len(fm["packs"]) == 34
+    assert fm["total_packs"] == 40 and len(fm["packs"]) == 40
     with (ROOT / "data/ohqs_v1_five_module_packs.csv").open(encoding="utf-8") as f:
         fm_csv = list(csv.DictReader(f))
-    assert len(fm_csv) == 34
+    assert len(fm_csv) == 40
     fm_jsonl = [
         json.loads(line)
         for line in (ROOT / "data/ohqs_v1_five_module_packs.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(fm_jsonl) == 34
+    assert len(fm_jsonl) == 40
     assert {r["pack_id"] for r in fm_csv} == {p["pack_id"] for p in fm["packs"]}
     assert {r["pack_id"] for r in fm_jsonl} == {p["pack_id"] for p in fm["packs"]}
 
@@ -125,14 +126,14 @@ def main() -> int:
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    assert "cff-version: 1.2.0" in cff and 'version: "1.4.0"' in cff and "CC-BY-4.0" in cff
+    assert "cff-version: 1.2.0" in cff and 'version: "1.5.0"' in cff and "CC-BY-4.0" in cff
     assert (ROOT / "CONTRIBUTING.md").is_file()
     assert (ROOT / "examples/queries_duckdb.sql").is_file()
     assert (ROOT / "examples/queries_sqlite.sql").is_file()
     assert (ROOT / "examples/run_sqlite_examples.py").is_file()
     assert (ROOT / "examples/analyze_pandas.py").is_file()
 
-    print("OPEN_DATASETS_VALIDATED forms=47 five_module_packs=34 gov_packs=44 gov_sources=372 city_overlays=40 states=19 jurisdictions=46 openapi_paths=4 cff=1.4.0")
+    print("OPEN_DATASETS_VALIDATED forms=47 five_module_packs=40 gov_packs=44 gov_sources=372 city_overlays=47 states=26 jurisdictions=46 openapi_paths=4 cff=1.5.0")
     return 0
 
 
