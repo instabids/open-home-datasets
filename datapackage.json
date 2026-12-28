@@ -1,0 +1,70 @@
+{
+  "name": "instabids-open-home-datasets",
+  "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "homepage": "https://instabids.ai/us/research/state-of-us-home-projects-2027",
+  "contributors": [
+    {
+      "title": "InstaBids Labs, Inc.",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "ohqs_v1_forms_catalog_csv",
+      "path": "data/ohqs_v1_forms_catalog.csv",
+      "format": "csv",
+      "bytes": 3640,
+      "hash": "sha256:d3afbc2d7ac23d41068312603352467e79bd2c10dabb938e61dc245dc6985658"
+    },
+    {
+      "name": "ohqs_v1_forms_catalog_jsonl",
+      "path": "data/ohqs_v1_forms_catalog.jsonl",
+      "format": "jsonl",
+      "bytes": 8921,
+      "hash": "sha256:ebe3c10835497e0baad690c4899000d1995dfe9d7838384b066b52249139a2b0"
+    },
+    {
+      "name": "ohqs_v1_gov_packs_csv",
+      "path": "data/ohqs_v1_gov_packs.csv",
+      "format": "csv",
+      "bytes": 3163,
+      "hash": "sha256:283a2d6c72f4b5df3a6bd273e94a61bbf38c05b65cfbdc693fa96590bf3b871b"
+    },
+    {
+      "name": "ohqs_v1_gov_sources_csv",
+      "path": "data/ohqs_v1_gov_sources.csv",
+      "format": "csv",
+      "bytes": 47231,
+      "hash": "sha256:5a2125b57114fa6e362aa1ca8f472d3b20311a3457333c9c7aebea233573bef1"
+    },
+    {
+      "name": "ohqs_v1_gov_sources_jsonl",
+      "path": "data/ohqs_v1_gov_sources.jsonl",
+      "format": "jsonl",
+      "bytes": 77309,
+      "hash": "sha256:bdbe2eca695193e40a6b0581e9c8fe21a9e82c6764dde988c94e09d6e4afeec9"
+    },
+    {
+      "name": "us_building_permits_2025_46_jurisdictions_csv",
+      "path": "data/us_building_permits_2025_46_jurisdictions.csv",
+      "format": "csv",
+      "bytes": 4326,
+      "hash": "sha256:3dae21afa02583f8b9b80491a56d9039442e8ac7a60cce6f664b5987c24a0d1a"
+    },
+    {
+      "name": "us_building_permits_2025_46_jurisdictions_jsonl",
+      "path": "data/us_building_permits_2025_46_jurisdictions.jsonl",
+      "format": "jsonl",
+      "bytes": 10211,
+      "hash": "sha256:72b141abb559aa477bb4b055636fb02d5dfc6b9f386295e0d7b2669d97bca88f"
+    }
+  ]
+}

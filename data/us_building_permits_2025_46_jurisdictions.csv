@@ -1,0 +1,47 @@
+jurisdiction,name,survey_year,permitted_units,single_family_units,source_url,source_read_date
+AK,Alaska,2025,835,562,https://www.census.gov/construction/nrc/index.html,2026-12-11
+AL,Alabama,2025,19041,15376,https://www.census.gov/construction/nrc/index.html,2026-12-11
+AR,Arkansas,2025,15467,10272,https://www.census.gov/construction/nrc/index.html,2026-12-11
+AZ,Arizona,2025,51532,33371,https://www.census.gov/construction/nrc/index.html,2026-12-11
+CA,California,2025,103848,57731,https://www.census.gov/construction/nrc/index.html,2026-12-11
+CO,Colorado,2025,33734,17383,https://www.census.gov/construction/nrc/index.html,2026-12-11
+DC,District of Columbia,2025,1591,181,https://www.census.gov/construction/nrc/index.html,2026-12-11
+DE,Delaware,2025,6468,5422,https://www.census.gov/construction/nrc/index.html,2026-12-11
+FL,Florida,2025,178293,111169,https://www.census.gov/construction/nrc/index.html,2026-12-11
+GA,Georgia,2025,61179,44338,https://www.census.gov/construction/nrc/index.html,2026-12-11
+HI,Hawaii,2025,3708,2420,https://www.census.gov/construction/nrc/index.html,2026-12-11
+IA,Iowa,2025,13631,7286,https://www.census.gov/construction/nrc/index.html,2026-12-11
+IL,Illinois,2025,18514,10780,https://www.census.gov/construction/nrc/index.html,2026-12-11
+IN,Indiana,2025,29076,19877,https://www.census.gov/construction/nrc/index.html,2026-12-11
+KS,Kansas,2025,10258,6072,https://www.census.gov/construction/nrc/index.html,2026-12-11
+KY,Kentucky,2025,14915,8784,https://www.census.gov/construction/nrc/index.html,2026-12-11
+LA,Louisiana,2025,14201,11197,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MA,Massachusetts,2025,12477,5018,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MD,Maryland,2025,13358,9345,https://www.census.gov/construction/nrc/index.html,2026-12-11
+ME,Maine,2025,6865,4650,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MI,Michigan,2025,22940,15427,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MN,Minnesota,2025,20941,12880,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MO,Missouri,2025,17423,11323,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MS,Mississippi,2025,8370,7283,https://www.census.gov/construction/nrc/index.html,2026-12-11
+MT,Montana,2025,5232,2650,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NC,North Carolina,2025,86164,65300,https://www.census.gov/construction/nrc/index.html,2026-12-11
+ND,North Dakota,2025,2401,1721,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NE,Nebraska,2025,10534,5498,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NH,New Hampshire,2025,5030,3279,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NM,New Mexico,2025,4990,3539,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NV,Nevada,2025,18540,12190,https://www.census.gov/construction/nrc/index.html,2026-12-11
+NY,New York,2025,38667,11494,https://www.census.gov/construction/nrc/index.html,2026-12-11
+OH,Ohio,2025,33630,17307,https://www.census.gov/construction/nrc/index.html,2026-12-11
+OK,Oklahoma,2025,15479,11547,https://www.census.gov/construction/nrc/index.html,2026-12-11
+OR,Oregon,2025,14668,9044,https://www.census.gov/construction/nrc/index.html,2026-12-11
+PA,Pennsylvania,2025,25707,15810,https://www.census.gov/construction/nrc/index.html,2026-12-11
+SC,South Carolina,2025,45858,39893,https://www.census.gov/construction/nrc/index.html,2026-12-11
+SD,South Dakota,2025,5288,3278,https://www.census.gov/construction/nrc/index.html,2026-12-11
+TN,Tennessee,2025,43362,32057,https://www.census.gov/construction/nrc/index.html,2026-12-11
+TX,Texas,2025,210133,140490,https://www.census.gov/construction/nrc/index.html,2026-12-11
+VA,Virginia,2025,33089,20453,https://www.census.gov/construction/nrc/index.html,2026-12-11
+VT,Vermont,2025,2294,1287,https://www.census.gov/construction/nrc/index.html,2026-12-11
+WA,Washington,2025,34913,17780,https://www.census.gov/construction/nrc/index.html,2026-12-11
+WI,Wisconsin,2025,25569,13405,https://www.census.gov/construction/nrc/index.html,2026-12-11
+WV,West Virginia,2025,3945,3599,https://www.census.gov/construction/nrc/index.html,2026-12-11
+WY,Wyoming,2025,2231,1725,https://www.census.gov/construction/nrc/index.html,2026-12-11

@@ -1,0 +1,18 @@
+{
+  "title": "US Home Projects & Open Home Quote Standard (OHQS v1) Datasets",
+  "id": "instabids/us-home-projects-ohqs-v1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "47 bilingual home-project scope packs, 372 dated .gov source references, and 46-jurisdiction US Census 2025 building permits",
+  "keywords": [
+    "housing",
+    "construction",
+    "government",
+    "united states",
+    "open data",
+    "json schema"
+  ]
+}

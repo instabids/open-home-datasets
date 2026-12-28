@@ -1,0 +1,100 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "InstaBids Public Open Data & Calculators Catalog API",
+    "version": "1.0.0",
+    "description": "Keyless, read-only public JSON endpoints for U.S. residential home-project sizing calculators, the Open Home Quote Standard (OHQS) public feed, and dated .gov housing open-data compilations maintained by InstaBids Labs, Inc.",
+    "contact": {
+      "name": "InstaBids Labs, Inc.",
+      "url": "https://instabids.ai/us/data"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://instabids.ai",
+      "description": "Production read-only public JSON endpoints"
+    }
+  ],
+  "paths": {
+    "/us/calculators/index.json": {
+      "get": {
+        "operationId": "listCalculators",
+        "summary": "List live residential home-project sizing calculators and JSON Schemas",
+        "description": "Returns the catalog of live keyless home-project calculators with slugs, categories, primary standards, input/output JSON Schemas, and canonical URLs.",
+        "responses": {
+          "200": {
+            "description": "Calculator catalog JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/us/data/mcp.json": {
+      "get": {
+        "operationId": "listOpenDataManifest",
+        "summary": "List CC BY 4.0 U.S. housing and home-improvement open-data feeds",
+        "description": "Returns metadata and canonical URLs for public U.S. housing, building-permit, and residential construction reference datasets.",
+        "responses": {
+          "200": {
+            "description": "Open-data manifest JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/us/scope-checklists/contractor-bid-sheet-builder/data.json": {
+      "get": {
+        "operationId": "getOhqsPublicFeed",
+        "summary": "Retrieve the hosted Open Home Quote Standard (OHQS) public pack feed",
+        "description": "Returns currently hosted OHQS v1 scope checklist packs, pack versions, and dated primary references.",
+        "responses": {
+          "200": {
+            "description": "OHQS public feed JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/us/research/state-of-us-home-projects-2027/data.json": {
+      "get": {
+        "operationId": "getUsHomeProjects2027Study",
+        "summary": "Retrieve the 2027 U.S. Home Projects .gov study JSON",
+        "description": "Returns dated U.S. Census building-permit and housing-stock summary records for 46 included U.S. jurisdictions.",
+        "responses": {
+          "200": {
+            "description": "2027 U.S. Home Projects study JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
