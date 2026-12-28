@@ -5,11 +5,17 @@ basement_waterproofing.installation,2,5-module,installation,basement-waterproofi
 concrete.installation,2,5-module,installation,concrete-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 drywall.repair,2,5-module,repair,drywall-contractor,2026-12-28,3,3,2,4,4,3,9,CC-BY-4.0
 electrical_panel.repair,2,5-module,repair,electrical-panel-upgrade,2026-12-28,3,3,3,4,4,3,11,CC-BY-4.0
+ev_charger.installation,2,5-module,installation,ev-charger-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 fence.installation,2,5-module,installation,fence-contractor,2026-12-28,3,3,3,5,4,3,6,CC-BY-4.0
+flooring.installation,2,5-module,installation,flooring-installer,2026-12-28,3,3,3,4,4,3,7,CC-BY-4.0
 garage_door.repair,1,5-module,repair,garage-door-installer,2026-12-28,3,2,2,4,3,3,4,CC-BY-4.0
 garage_door.replacement,2,5-module,replacement,garage-door-installer,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
+gutter.replacement,2,5-module,replacement,gutter-installer,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
+hvac.replacement,3,5-module,replacement,hvac,2026-12-28,3,3,3,6,4,3,9,CC-BY-4.0
+insulation.installation,2,5-module,installation,insulation-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 lawn_mowing.maintenance,1,5-module,maintenance,lawn-mowing,2026-12-28,4,3,7,5,6,4,7,CC-BY-4.0
 residential_solar.installation,2,5-module,installation,solar-installer,2026-12-28,3,3,3,5,4,3,7,CC-BY-4.0
+roof.replacement,3,5-module,replacement,roofer,2026-12-28,3,3,3,7,4,3,3,CC-BY-4.0
 roofing_insulation.installation,1,5-module,installation,attic-insulation,2026-12-28,4,4,6,6,6,5,12,CC-BY-4.0
 siding.replacement,2,5-module,replacement,siding-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 swimming_pool.installation,2,5-module,installation,pool-builder,2026-12-28,3,3,3,5,4,3,10,CC-BY-4.0
