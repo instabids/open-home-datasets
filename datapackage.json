@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -70,22 +70,22 @@
       "name": "ohqs_v1_city_overlays_json",
       "path": "data/ohqs_v1_city_overlays.json",
       "format": "json",
-      "bytes": 283780,
-      "hash": "sha256:f99b8f5516a23c03838f1418f03b0c48554f7266f7776d2aa047a0937a93c7a7"
+      "bytes": 302750,
+      "hash": "sha256:d74dbd0e21f28bc7663caf1f0fe62c36cee01edaf6cea844ae7ab3c82357bb5c"
     },
     {
       "name": "ohqs_v1_city_overlays_csv",
       "path": "data/ohqs_v1_city_overlays.csv",
       "format": "csv",
-      "bytes": 114918,
-      "hash": "sha256:90ad0ce008a3d6746ee27391a2a4f2a136045291549e466b6f6d28cac543a24d"
+      "bytes": 122711,
+      "hash": "sha256:f25f620c2f0f3283e9453250b827b7ee6c612e1f14e1c389b6d84b5fec283568"
     },
     {
       "name": "ohqs_v1_city_overlays_jsonl",
       "path": "data/ohqs_v1_city_overlays.jsonl",
       "format": "jsonl",
-      "bytes": 253089,
-      "hash": "sha256:46334743313684686b3779d66ee1d15111cd8f1892fdc3cb2c59ce9e8b442097"
+      "bytes": 270143,
+      "hash": "sha256:3b78fad4777c53692447b9eaf1c81bce8ef9a6b7643632e2f3444378cd83cc97"
     },
     {
       "name": "ohqs-v1-five-module-packs-json",
@@ -118,5 +118,5 @@
       "hash": "sha256:924e91737ae9ba399e02f5320aca6e22e7252244d042eb6176f2b1a46135956f"
     }
   ],
-  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 59 OHQS v1 scope packs, 57 live 5-module trade packs, 372 dated .gov references, 71 flagship municipal permit overlays across 45 states + DC (57 cities), 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
+  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 59 OHQS v1 scope packs, 57 live 5-module trade packs, 372 dated .gov references, 75 flagship municipal permit overlays across 45 states + DC (61 cities), 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
 }

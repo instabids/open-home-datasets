@@ -35,7 +35,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.10.0"
+    assert dp["version"] == "1.11.0"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -60,11 +60,11 @@ def main() -> int:
     for row in gov_sources:
         assert_https_gov(row["source_url"])
 
-    # Validate 71 flagship municipal permit overlays across 46 jurisdictions (45 states + DC)
+    # Validate 75 flagship municipal permit overlays across 46 jurisdictions (45 states + DC)
     co_raw = (ROOT / "data/ohqs_v1_city_overlays.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", co_raw), "Dollar figure found in city overlays"
     co = json.loads(co_raw)
-    assert co["total_overlays"] == 71 and len(co["overlays"]) == 71
+    assert co["total_overlays"] == 75 and len(co["overlays"]) == 75
     assert len({o["state"] for o in co["overlays"]}) == 46
     assert sum(1 for o in co["overlays"] if o["city"] == "Lighthouse Point" and o["state"] == "FL") == 8
     assert sum(1 for o in co["overlays"] if o["city"] == "Austin" and o["state"] == "TX") == 3
@@ -81,13 +81,13 @@ def main() -> int:
 
     with (ROOT / "data/ohqs_v1_city_overlays.csv").open(encoding="utf-8") as f:
         co_csv = list(csv.DictReader(f))
-    assert len(co_csv) == 71
+    assert len(co_csv) == 75
     co_jsonl = [
         json.loads(line)
         for line in (ROOT / "data/ohqs_v1_city_overlays.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(co_jsonl) == 71
+    assert len(co_jsonl) == 75
     assert {r["overlay_id"] for r in co_csv} == {o["overlay_id"] for o in co["overlays"]}
     assert {r["overlay_id"] for r in co_jsonl} == {o["overlay_id"] for o in co["overlays"]}
 
@@ -122,14 +122,14 @@ def main() -> int:
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    assert "cff-version: 1.2.0" in cff and 'version: "1.10.0"' in cff and "CC-BY-4.0" in cff
+    assert "cff-version: 1.2.0" in cff and 'version: "1.11.0"' in cff and "CC-BY-4.0" in cff
     assert (ROOT / "CONTRIBUTING.md").is_file()
     assert (ROOT / "examples/queries_duckdb.sql").is_file()
     assert (ROOT / "examples/queries_sqlite.sql").is_file()
     assert (ROOT / "examples/run_sqlite_examples.py").is_file()
     assert (ROOT / "examples/analyze_pandas.py").is_file()
 
-    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=71 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.10.0")
+    print("OPEN_DATASETS_VALIDATED forms=59 five_module_packs=57 gov_packs=44 gov_sources=372 city_overlays=75 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.11.0")
     return 0
 
 

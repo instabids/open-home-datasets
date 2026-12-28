@@ -1,4 +1,4 @@
--- SQLite analytical queries for instabids/open-home-datasets (v1.10.0)
+-- SQLite analytical queries for instabids/open-home-datasets (v1.11.0)
 -- Executed automatically by examples/run_sqlite_examples.py using Python's built-in sqlite3 module.
 
 -- Q1: Top 10 included jurisdictions by 2025 single-family permitted units (46 jurisdictions; not a 50-state sum)
