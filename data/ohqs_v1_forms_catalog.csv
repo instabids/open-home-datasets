@@ -10,7 +10,9 @@ basement_finishing.renovation,1,renovation,heavy,typical,basement-finishing,2026
 basement_waterproofing.installation,2,installation,heavy,conditional,basement-waterproofing,2026-12-28,4,0,CC-BY-4.0
 basement_waterproofing.repair,2,repair,standard,conditional,basement-waterproofing,2026-12-28,4,0,CC-BY-4.0
 bathroom.renovation,3,renovation,heavy,typical,bathroom-remodeler,2026-12-28,4,0,CC-BY-4.0
+bathroom_exhaust_fan.installation,1,installation,standard,conditional,bathroom-exhaust-fan-installer,2026-12-28,4,0,CC-BY-4.0
 brick_masonry.repair,1,repair,standard,none,brick-masonry-contractor,2026-12-28,4,0,CC-BY-4.0
+cabinet_painting.maintenance,1,maintenance,standard,none,cabinet-painting,2026-12-28,4,0,CC-BY-4.0
 cabinet_refacing.renovation,1,renovation,standard,none,cabinet-refacing-contractor,2026-12-28,4,0,CC-BY-4.0
 carpet.installation,1,installation,light,none,carpet-installer,2026-12-28,4,0,CC-BY-4.0
 chimney.repair,1,repair,standard,conditional,chimney-repair,2026-12-28,4,0,CC-BY-4.0
@@ -22,8 +24,10 @@ crawl_space_encapsulation.installation,1,installation,heavy,conditional,crawl-sp
 deck.installation,3,installation,heavy,typical,deck-builder,2026-12-28,4,0,CC-BY-4.0
 deck.repair,2,repair,standard,conditional,deck-builder,2026-12-28,4,0,CC-BY-4.0
 drain_cleaning.maintenance,1,maintenance,light,none,drain-cleaning,2026-12-28,4,0,CC-BY-4.0
+dryer_vent_cleaning.maintenance,1,maintenance,light,none,dryer-vent-cleaning,2026-12-28,4,0,CC-BY-4.0
 drywall.installation,2,installation,heavy,conditional,drywall-contractor,2026-12-28,4,0,CC-BY-4.0
 drywall.repair,2,repair,standard,none,drywall-contractor,2026-12-28,4,0,CC-BY-4.0
+electrical.repair,1,repair,standard,conditional,electrician,2026-12-28,4,0,CC-BY-4.0
 electrical_panel.repair,2,repair,standard,conditional,electrical-panel-upgrade,2026-12-28,4,0,CC-BY-4.0
 electrical_panel.replacement,3,replacement,heavy,typical,electrical-panel-upgrade,2026-12-28,4,0,CC-BY-4.0
 epoxy_garage_floor.installation,1,installation,standard,none,epoxy-garage-floor-installer,2026-12-28,4,0,CC-BY-4.0
@@ -72,6 +76,7 @@ roof.replacement,3,replacement,heavy,typical,roofer,2026-12-28,4,0,CC-BY-4.0
 roofing_insulation.installation,1,installation,heavy,conditional,attic-insulation,2026-12-28,6,0,CC-BY-4.0
 septic_system.repair,1,repair,heavy,typical,septic-system-replacement,2026-12-28,4,0,CC-BY-4.0
 sewer_line.replacement,1,replacement,heavy,typical,sewer-line-contractor,2026-12-28,4,0,CC-BY-4.0
+shower_tile.installation,1,installation,heavy,conditional,shower-tile-and-waterproofing-contractor,2026-12-28,4,0,CC-BY-4.0
 siding.repair,2,repair,standard,conditional,siding-contractor,2026-12-28,4,0,CC-BY-4.0
 siding.replacement,2,replacement,heavy,conditional,siding-contractor,2026-12-28,4,0,CC-BY-4.0
 slab_leak.repair,1,repair,standard,conditional,slab-leak-repair,2026-12-28,4,0,CC-BY-4.0
