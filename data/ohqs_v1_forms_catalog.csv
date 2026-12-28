@@ -53,6 +53,7 @@ landscaping.installation,3,installation,heavy,conditional,landscaping-contractor
 landscaping.maintenance,2,maintenance,light,none,landscaping-contractor,2026-12-28,4,0,CC-BY-4.0
 lawn_mowing.maintenance,1,maintenance,light,none,lawn-mowing,2026-12-28,6,0,CC-BY-4.0
 metal_roofing.installation,1,installation,heavy,typical,metal-roofing-contractor,2026-12-28,4,0,CC-BY-4.0
+mini_split.installation,1,installation,heavy,typical,mini-split-installer,2026-12-28,4,0,CC-BY-4.0
 mold_remediation.repair,1,repair,standard,none,mold-remediation,2026-12-28,4,0,CC-BY-4.0
 pest_control.maintenance,1,maintenance,light,none,pest-control,2026-12-28,4,0,CC-BY-4.0
 plumbing.repair,2,repair,standard,conditional,plumber,2026-12-28,4,0,CC-BY-4.0
@@ -76,13 +77,16 @@ sprinkler_system.installation,1,installation,standard,conditional,sprinkler-syst
 sprinkler_system.repair,1,repair,light,none,sprinkler-system-installer,2026-12-28,4,0,CC-BY-4.0
 standby_generator.installation,1,installation,heavy,typical,generator-contractor,2026-12-28,4,0,CC-BY-4.0
 stucco.repair,1,repair,standard,conditional,stucco-contractor,2026-12-28,4,0,CC-BY-4.0
+sump_pump.installation,1,installation,standard,conditional,sump-pump-installation,2026-12-28,4,0,CC-BY-4.0
 swimming_pool.installation,2,installation,heavy,typical,pool-builder,2026-12-28,4,0,CC-BY-4.0
 swimming_pool.renovation,1,renovation,heavy,typical,pool-builder,2026-12-28,3,0,CC-BY-4.0
 swimming_pool.repair,1,repair,standard,conditional,pool-builder,2026-12-28,4,0,CC-BY-4.0
+tankless_water_heater.installation,1,installation,heavy,typical,tankless-water-heater-contractor,2026-12-28,4,0,CC-BY-4.0
 tree_removal.maintenance,1,maintenance,standard,conditional,tree-removal,2026-12-28,4,0,CC-BY-4.0
 tree_service.maintenance,3,maintenance,standard,conditional,tree-service,2026-12-28,4,0,CC-BY-4.0
 water_damage_restoration.repair,1,repair,standard,none,water-damage-restoration,2026-12-28,4,0,CC-BY-4.0
 water_heater.repair,1,repair,standard,conditional,water-heater-contractor,2026-12-27,4,1,CC-BY-4.0
 water_heater.replacement,1,replacement,heavy,typical,water-heater-contractor,2026-12-27,3,0,CC-BY-4.0
 water_softener.installation,1,installation,standard,conditional,water-softener-installer,2026-12-28,4,0,CC-BY-4.0
+whole_house_rewire.replacement,1,replacement,heavy,typical,whole-house-rewire,2026-12-28,4,0,CC-BY-4.0
 windows_and_doors.replacement,2,replacement,heavy,conditional,window-replacement,2026-12-28,4,0,CC-BY-4.0

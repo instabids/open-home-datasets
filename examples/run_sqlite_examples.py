@@ -32,8 +32,8 @@ def main() -> int:
     assert counts["permits"] == 46
     assert counts["city_overlays"] == 77
     assert counts["gov_sources"] == 372
-    assert counts["five_module_packs"] == 85
-    assert counts["forms_catalog"] == 87
+    assert counts["five_module_packs"] == 89
+    assert counts["forms_catalog"] == 91
 
     top_permits = conn.execute(
         """
@@ -70,12 +70,12 @@ def main() -> int:
     five_mod = conn.execute(
         "SELECT pack_id, CAST(variants_count AS INTEGER), CAST(site_measurements_count AS INTEGER) FROM five_module_packs ORDER BY pack_id"
     ).fetchall()
-    assert len(five_mod) == 85
+    assert len(five_mod) == 89
 
     print("Top 5 included jurisdictions by 2025 single-family permits (46-jurisdiction snapshot):", top_permits)
     print("Flagship city overlays by city (77 total across 45 states + DC):", by_city)
     print("Top 5 OHQS packs by .gov primary sources:", top_gov)
-    print("SQLITE_QUERY_PACK_OK tables=5 rows_checked=667")
+    print("SQLITE_QUERY_PACK_OK tables=5 rows_checked=675")
     return 0
 
 

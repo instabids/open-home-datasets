@@ -53,6 +53,7 @@ landscaping.installation,3,5-module,installation,heavy,conditional,landscaping-c
 landscaping.maintenance,2,5-module,maintenance,light,none,landscaping-contractor,2026-12-28,3,3,3,4,4,3,8,CC-BY-4.0
 lawn_mowing.maintenance,1,5-module,maintenance,light,none,lawn-mowing,2026-12-28,4,3,7,5,6,4,7,CC-BY-4.0
 metal_roofing.installation,1,5-module,installation,heavy,typical,metal-roofing-contractor,2026-12-28,3,3,2,4,4,2,8,CC-BY-4.0
+mini_split.installation,1,5-module,installation,heavy,typical,mini-split-installer,2026-12-28,3,3,2,4,4,2,6,CC-BY-4.0
 mold_remediation.repair,1,5-module,repair,standard,none,mold-remediation,2026-12-28,3,3,2,4,4,3,9,CC-BY-4.0
 pest_control.maintenance,1,5-module,maintenance,light,none,pest-control,2026-12-28,3,3,2,4,4,3,6,CC-BY-4.0
 plumbing.repair,2,5-module,repair,standard,conditional,plumber,2026-12-28,3,3,2,5,4,3,10,CC-BY-4.0
@@ -76,11 +77,14 @@ sprinkler_system.installation,1,5-module,installation,standard,conditional,sprin
 sprinkler_system.repair,1,5-module,repair,light,none,sprinkler-system-installer,2026-12-28,3,3,1,4,4,2,7,CC-BY-4.0
 standby_generator.installation,1,5-module,installation,heavy,typical,generator-contractor,2026-12-28,3,3,1,4,4,2,8,CC-BY-4.0
 stucco.repair,1,5-module,repair,standard,conditional,stucco-contractor,2026-12-28,3,3,1,4,4,2,8,CC-BY-4.0
+sump_pump.installation,1,5-module,installation,standard,conditional,sump-pump-installation,2026-12-28,3,3,1,4,4,2,8,CC-BY-4.0
 swimming_pool.installation,2,5-module,installation,heavy,typical,pool-builder,2026-12-28,3,3,3,5,4,3,10,CC-BY-4.0
 swimming_pool.renovation,1,5-module,renovation,heavy,typical,pool-builder,2026-12-28,3,2,3,4,3,3,8,CC-BY-4.0
 swimming_pool.repair,1,5-module,repair,standard,conditional,pool-builder,2026-12-28,3,3,1,4,4,2,4,CC-BY-4.0
+tankless_water_heater.installation,1,5-module,installation,heavy,typical,tankless-water-heater-contractor,2026-12-28,3,3,1,4,4,2,8,CC-BY-4.0
 tree_removal.maintenance,1,5-module,maintenance,standard,conditional,tree-removal,2026-12-28,3,3,3,4,4,2,3,CC-BY-4.0
 tree_service.maintenance,3,5-module,maintenance,standard,conditional,tree-service,2026-12-28,3,3,3,4,4,3,5,CC-BY-4.0
 water_damage_restoration.repair,1,5-module,repair,standard,none,water-damage-restoration,2026-12-28,3,3,2,4,4,3,8,CC-BY-4.0
 water_softener.installation,1,5-module,installation,standard,conditional,water-softener-installer,2026-12-28,3,3,2,4,4,2,5,CC-BY-4.0
+whole_house_rewire.replacement,1,5-module,replacement,heavy,typical,whole-house-rewire,2026-12-28,3,3,2,4,4,2,7,CC-BY-4.0
 windows_and_doors.replacement,2,5-module,replacement,heavy,conditional,window-replacement,2026-12-28,3,3,4,4,4,3,12,CC-BY-4.0
