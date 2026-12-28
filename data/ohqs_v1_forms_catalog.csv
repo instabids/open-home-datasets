@@ -2,9 +2,13 @@ pack_id,pack_version,job_mode,trade_slug,reviewed_on,question_count,license
 appliance.repair,1,repair,appliance-repair,2026-12-28,4,CC-BY-4.0
 artificial_turf.installation,1,installation,artificial-turf-installer,2026-12-28,6,CC-BY-4.0
 artificial_turf.repair,1,repair,artificial-turf-installer,2026-12-28,4,CC-BY-4.0
+asphalt_driveway.replacement,1,replacement,asphalt-driveway-contractor,2026-12-28,4,CC-BY-4.0
 basement_waterproofing.installation,2,installation,basement-waterproofing,2026-12-28,4,CC-BY-4.0
 basement_waterproofing.repair,2,repair,basement-waterproofing,2026-12-28,4,CC-BY-4.0
 bathroom.renovation,3,renovation,bathroom-remodeler,2026-12-28,4,CC-BY-4.0
+brick_masonry.repair,1,repair,brick-masonry-contractor,2026-12-28,4,CC-BY-4.0
+cabinet_refacing.renovation,1,renovation,cabinet-refacing-contractor,2026-12-28,4,CC-BY-4.0
+carpet.installation,1,installation,carpet-installer,2026-12-28,4,CC-BY-4.0
 chimney.repair,1,repair,chimney-repair,2026-12-28,4,CC-BY-4.0
 concrete.installation,2,installation,concrete-contractor,2026-12-28,4,CC-BY-4.0
 concrete.repair,2,repair,concrete-contractor,2026-12-28,4,CC-BY-4.0

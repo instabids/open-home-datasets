@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/instabids/open-home-datasets"
 url: "https://instabids.ai/us/research/state-of-us-home-projects-2027"
 license: "CC-BY-4.0"
-version: "1.9.0"
+version: "1.10.0"
 date-released: "2026-12-28"
 keywords:
   - "open-home-quote-standard"
@@ -21,7 +21,7 @@ keywords:
   - "home-improvement"
 abstract: >-
   Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets maintained by
-  InstaBids Labs, Inc., including 55 bilingual OHQS v1 scope packs, 53 live 5-module trade
-  packs, 372 dated HTTPS .gov references, 67 flagship municipal permit overlays across 45 U.S.
+  InstaBids Labs, Inc., including 59 bilingual OHQS v1 scope packs, 57 live 5-module trade
+  packs, 372 dated HTTPS .gov references, 71 flagship municipal permit overlays across 45 U.S.
   states + DC with SHA-256 capture hashes and public disclaimers, 46-jurisdiction U.S. Census 2025
   building permits, and an OpenAPI 3.0.3 catalog specification.

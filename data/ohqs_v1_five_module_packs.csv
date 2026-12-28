@@ -2,9 +2,13 @@ pack_id,pack_version,blueprint_version,job_mode,trade_public_slug,reviewed_on,va
 appliance.repair,1,5-module,repair,appliance-repair,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 artificial_turf.installation,1,5-module,installation,artificial-turf-installer,2026-12-28,4,4,7,6,6,5,9,CC-BY-4.0
 artificial_turf.repair,1,5-module,repair,artificial-turf-installer,2026-12-28,4,3,4,4,4,4,8,CC-BY-4.0
+asphalt_driveway.replacement,1,5-module,replacement,asphalt-driveway-contractor,2026-12-28,3,3,1,4,4,2,6,CC-BY-4.0
 basement_waterproofing.installation,2,5-module,installation,basement-waterproofing,2026-12-28,3,3,4,4,4,3,13,CC-BY-4.0
 basement_waterproofing.repair,2,5-module,repair,basement-waterproofing,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 bathroom.renovation,3,5-module,renovation,bathroom-remodeler,2026-12-28,3,3,3,6,4,3,15,CC-BY-4.0
+brick_masonry.repair,1,5-module,repair,brick-masonry-contractor,2026-12-28,3,3,1,4,4,2,7,CC-BY-4.0
+cabinet_refacing.renovation,1,5-module,renovation,cabinet-refacing-contractor,2026-12-28,3,3,2,4,4,2,8,CC-BY-4.0
+carpet.installation,1,5-module,installation,carpet-installer,2026-12-28,3,3,2,4,4,2,6,CC-BY-4.0
 chimney.repair,1,5-module,repair,chimney-repair,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0
 concrete.installation,2,5-module,installation,concrete-contractor,2026-12-28,3,3,3,4,4,3,9,CC-BY-4.0
 concrete.repair,2,5-module,repair,concrete-contractor,2026-12-28,3,3,2,4,4,3,7,CC-BY-4.0

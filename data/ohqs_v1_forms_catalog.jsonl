@@ -1,9 +1,13 @@
 {"pack_id": "appliance.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "appliance-repair", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "artificial_turf.installation", "pack_version": 1, "job_mode": "installation", "trade_slug": "artificial-turf-installer", "reviewed_on": "2026-12-28", "question_count": 6, "license": "CC-BY-4.0"}
 {"pack_id": "artificial_turf.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "artificial-turf-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "asphalt_driveway.replacement", "pack_version": 1, "job_mode": "replacement", "trade_slug": "asphalt-driveway-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "basement_waterproofing.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "basement-waterproofing", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "basement_waterproofing.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "basement-waterproofing", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "bathroom.renovation", "pack_version": 3, "job_mode": "renovation", "trade_slug": "bathroom-remodeler", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "brick_masonry.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "brick-masonry-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "cabinet_refacing.renovation", "pack_version": 1, "job_mode": "renovation", "trade_slug": "cabinet-refacing-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
+{"pack_id": "carpet.installation", "pack_version": 1, "job_mode": "installation", "trade_slug": "carpet-installer", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "chimney.repair", "pack_version": 1, "job_mode": "repair", "trade_slug": "chimney-repair", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "concrete.installation", "pack_version": 2, "job_mode": "installation", "trade_slug": "concrete-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
 {"pack_id": "concrete.repair", "pack_version": 2, "job_mode": "repair", "trade_slug": "concrete-contractor", "reviewed_on": "2026-12-28", "question_count": 4, "license": "CC-BY-4.0"}
