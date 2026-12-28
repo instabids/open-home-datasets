@@ -1,4 +1,4 @@
--- SQLite analytical queries for instabids/open-home-datasets (v1.12.0)
+-- SQLite analytical queries for instabids/open-home-datasets (v1.13.0)
 -- Executed automatically by examples/run_sqlite_examples.py using Python's built-in sqlite3 module.
 
 -- Q1: Top 10 included jurisdictions by 2025 single-family permitted units (46 jurisdictions; not a 50-state sum)
@@ -32,7 +32,7 @@ GROUP BY pack_id
 ORDER BY gov_sources DESC, pack_id
 LIMIT 10;
 
--- Q5: 57 live 5-module trade packs ranked by combined scope + measurement + variant depth
+-- Q5: 73 live 5-module trade packs ranked by combined scope + measurement + variant depth
 SELECT pack_id,
        CAST(variants_count AS INTEGER) AS variants,
        CAST(site_measurements_count AS INTEGER) AS measurements,

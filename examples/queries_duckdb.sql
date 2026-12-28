@@ -1,4 +1,4 @@
--- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.12.0)
+-- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.13.0)
 -- Run locally from repo root: duckdb -c "<query>"
 -- Or query directly over HTTPS from GitHub raw URLs!
 
@@ -9,7 +9,7 @@ FROM read_csv_auto('data/us_building_permits_2025_46_jurisdictions.csv')
 ORDER BY single_family_units DESC
 LIMIT 10;
 
--- 2. Published Flagship Municipal Permit Overlays by City & State (76 published overlays across 45 states + DC)
+-- 2. Published Flagship Municipal Permit Overlays by City & State (77 published overlays across 45 states + DC)
 SELECT state, city, COUNT(*) AS trade_overlays,
        STRING_AGG(trade_slug, ', ' ORDER BY trade_slug) AS trades
 FROM read_csv_auto('data/ohqs_v1_city_overlays.csv')
@@ -23,7 +23,7 @@ GROUP BY pack_id
 ORDER BY gov_source_count DESC, pack_id
 LIMIT 10;
 
--- 4. Published 5-Module Trade Packs complexity profile (57 live 5-module packs)
+-- 4. Published 5-Module Trade Packs complexity profile (73 live 5-module packs)
 SELECT pack_id, trade_public_slug, variants_count, photos_count,
        site_measurements_count, scope_items_count, exclusions_count
 FROM read_csv_auto('data/ohqs_v1_five_module_packs.csv')

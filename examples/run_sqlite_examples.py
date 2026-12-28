@@ -30,10 +30,10 @@ def main() -> int:
         "forms_catalog": load_csv(conn, "forms_catalog", DATA / "ohqs_v1_forms_catalog.csv"),
     }
     assert counts["permits"] == 46
-    assert counts["city_overlays"] == 76
+    assert counts["city_overlays"] == 77
     assert counts["gov_sources"] == 372
-    assert counts["five_module_packs"] == 57
-    assert counts["forms_catalog"] == 59
+    assert counts["five_module_packs"] == 73
+    assert counts["forms_catalog"] == 75
 
     top_permits = conn.execute(
         """
@@ -55,7 +55,7 @@ def main() -> int:
         ORDER BY n DESC, state, city
         """
     ).fetchall()
-    assert sum(row[2] for row in by_city) == 76
+    assert sum(row[2] for row in by_city) == 77
 
     lhp = conn.execute(
         "SELECT overlay_id, trade_slug FROM city_overlays WHERE city = 'Lighthouse Point' AND state = 'FL' ORDER BY overlay_id"
@@ -70,12 +70,12 @@ def main() -> int:
     five_mod = conn.execute(
         "SELECT pack_id, CAST(variants_count AS INTEGER), CAST(site_measurements_count AS INTEGER) FROM five_module_packs ORDER BY pack_id"
     ).fetchall()
-    assert len(five_mod) == 57
+    assert len(five_mod) == 73
 
     print("Top 5 included jurisdictions by 2025 single-family permits (46-jurisdiction snapshot):", top_permits)
-    print("Flagship city overlays by city (76 total across 45 states + DC):", by_city)
+    print("Flagship city overlays by city (77 total across 45 states + DC):", by_city)
     print("Top 5 OHQS packs by .gov primary sources:", top_gov)
-    print("SQLITE_QUERY_PACK_OK tables=5 rows_checked=610")
+    print("SQLITE_QUERY_PACK_OK tables=5 rows_checked=643")
     return 0
 
 
