@@ -62,6 +62,7 @@ pool_leak_detection.repair,1,repair,standard,none,water-leak-detection-contracto
 pool_service.maintenance,1,maintenance,light,none,pool-service,2026-12-28,4,0,CC-BY-4.0
 radon_mitigation.installation,1,installation,heavy,typical,radon-mitigation-system,2026-12-28,4,0,CC-BY-4.0
 residential_solar.installation,2,installation,heavy,typical,solar-installer,2026-12-28,4,0,CC-BY-4.0
+retaining_wall.installation,1,installation,heavy,typical,retaining-wall-contractor,2026-12-28,4,0,CC-BY-4.0
 roof.repair,2,repair,standard,conditional,roofer,2026-12-28,4,0,CC-BY-4.0
 roof.replacement,3,replacement,heavy,typical,roofer,2026-12-28,4,0,CC-BY-4.0
 roofing_insulation.installation,1,installation,heavy,conditional,attic-insulation,2026-12-28,6,0,CC-BY-4.0
@@ -71,7 +72,10 @@ siding.repair,2,repair,standard,conditional,siding-contractor,2026-12-28,4,0,CC-
 siding.replacement,2,replacement,heavy,conditional,siding-contractor,2026-12-28,4,0,CC-BY-4.0
 slab_leak.repair,1,repair,standard,conditional,slab-leak-repair,2026-12-28,4,0,CC-BY-4.0
 spray_foam_insulation.installation,1,installation,heavy,conditional,spray-foam-insulation,2026-12-28,4,0,CC-BY-4.0
+sprinkler_system.installation,1,installation,standard,conditional,sprinkler-system-installer,2026-12-28,4,0,CC-BY-4.0
+sprinkler_system.repair,1,repair,light,none,sprinkler-system-installer,2026-12-28,4,0,CC-BY-4.0
 standby_generator.installation,1,installation,heavy,typical,generator-contractor,2026-12-28,4,0,CC-BY-4.0
+stucco.repair,1,repair,standard,conditional,stucco-contractor,2026-12-28,4,0,CC-BY-4.0
 swimming_pool.installation,2,installation,heavy,typical,pool-builder,2026-12-28,4,0,CC-BY-4.0
 swimming_pool.renovation,1,renovation,heavy,typical,pool-builder,2026-12-28,3,0,CC-BY-4.0
 swimming_pool.repair,1,repair,standard,conditional,pool-builder,2026-12-28,4,0,CC-BY-4.0
