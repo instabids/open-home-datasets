@@ -22,6 +22,8 @@ configs:
     data_files: data/ohqs_v1_gov_sources.csv
   - config_name: ohqs_v1_city_overlays
     data_files: data/ohqs_v1_city_overlays.csv
+  - config_name: ohqs_v1_five_module_packs
+    data_files: data/ohqs_v1_five_module_packs.csv
   - config_name: us_building_permits_2025
     data_files: data/us_building_permits_2025_46_jurisdictions.csv
 ---
@@ -30,14 +32,15 @@ configs:
 
 Structured, dated, primary-source open datasets for U.S. residential construction, remodeling scope standardization, municipal permit overlays, and building-permit activity. Compiled and maintained openly by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)) under **CC BY 4.0**.
 
-## Dataset Tables (`v1.1.0`)
+## Dataset Tables (`v1.2.0`)
 
 | File | Rows | Description | Primary Source / Reference |
 |---|---:|---|---|
 | `data/ohqs_v1_forms_catalog.csv` (`.jsonl`) | 47 | Complete catalog of all 47 published OHQS v1 trade × job-mode bilingual scope forms (152 questions total). | [instabids/open-home-quote-standard](https://github.com/instabids/open-home-quote-standard) |
+| `data/ohqs_v1_five_module_packs.json` (`.csv`, `.jsonl`) | 16 | Published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions. | [OHQS v1.2.0](https://github.com/instabids/open-home-quote-standard) |
 | `data/ohqs_v1_gov_packs.csv` | 44 | Pack-level structure metrics for the 44 OHQS v1 packs whose references are strictly dated HTTPS `.gov` URLs. | [Contractor Bid-Sheet Builder](https://instabids.ai/us/scope-checklists/contractor-bid-sheet-builder) |
 | `data/ohqs_v1_gov_sources.csv` (`.jsonl`) | 372 | Dated HTTPS `.gov` primary-source references bound to the 44 strict `.gov`-only OHQS v1 packs. | Primary federal, state, and municipal `.gov` agencies |
-| `data/ohqs_v1_city_overlays.json` (`.csv`, `.jsonl`) | 12 | Published flagship municipal permit overlays grounded in dated official `.gov` / state statutory records (seven Lighthouse Point, FL trades and five U.S. metros: Fairfax County VA, Hayward CA, Chandler AZ, Richmond VA, Odessa TX), with SHA-256 capture hashes and verbatim public disclaimers. | Official municipal, county, and state permit offices (`2026-12-28`) · [OHQS v1.1.0](https://github.com/instabids/open-home-quote-standard) |
+| `data/ohqs_v1_city_overlays.json` (`.csv`, `.jsonl`) | 22 | Published flagship municipal permit overlays grounded in dated official `.gov` / state statutory records (all 8 Lighthouse Point, FL trades; 3 Austin, TX; 4 Seattle, WA; and 7 U.S. metros: Fairfax County VA, Hayward CA, Chandler AZ, Richmond VA, Odessa TX, Bloomington MN, Abilene TX), with SHA-256 capture hashes and verbatim public disclaimers. | Official municipal, county, and state permit offices (`2026-12-28`) · [OHQS v1.2.0](https://github.com/instabids/open-home-quote-standard) |
 | `data/us_building_permits_2025_46_jurisdictions.csv` (`.jsonl`) | 46 | U.S. Census Bureau 2025 Building Permits Survey totals (`permitted_units`, `single_family_units`) across 46 included U.S. jurisdictions (45 states + DC). | [U.S. Census Bureau](https://www.census.gov/construction/nrc/index.html) (read `2026-12-11`) · [2027 U.S. Home Projects Study](https://instabids.ai/us/research/state-of-us-home-projects-2027) |
 
 ## Scope, Methodology & Boundaries
@@ -51,7 +54,7 @@ Structured, dated, primary-source open datasets for U.S. residential constructio
 
 ## Machine-Readable Manifests
 
-- **Frictionless Data Package (`v1.1.0`):** [`datapackage.json`](datapackage.json) (10 resources with exact byte lengths and SHA-256 digests)
+- **Frictionless Data Package (`v1.2.0`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
 - **Kaggle Metadata:** [`dataset-metadata.json`](dataset-metadata.json)
 - **Context7 Manifest:** [`context7.json`](context7.json)
 

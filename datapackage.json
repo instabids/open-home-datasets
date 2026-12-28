@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -70,22 +70,53 @@
       "name": "ohqs_v1_city_overlays_json",
       "path": "data/ohqs_v1_city_overlays.json",
       "format": "json",
-      "bytes": 35562,
-      "hash": "sha256:b45d1eb0892ecbb81a887b7daceb6153d059950029b89cb69ae04e77681285b3"
+      "bytes": 73712,
+      "hash": "sha256:21f0fd10d7e3f2f7bfd462ec292955c0d5e578b1ca3d301f5b5ae28b4f8117c5"
     },
     {
       "name": "ohqs_v1_city_overlays_csv",
       "path": "data/ohqs_v1_city_overlays.csv",
       "format": "csv",
-      "bytes": 14505,
-      "hash": "sha256:13d3b0da88fed6c598f8b33a4a6fb2ff3353bb5a21bbc724901a62ca09dd7647"
+      "bytes": 29241,
+      "hash": "sha256:207a0da2b4a11dd9ed17927a133165b13cbf1d48c2198b1edcccc82e3449861f"
     },
     {
       "name": "ohqs_v1_city_overlays_jsonl",
       "path": "data/ohqs_v1_city_overlays.jsonl",
       "format": "jsonl",
-      "bytes": 18857,
-      "hash": "sha256:e1902ddc0028ec0d84d6a6084a3c964141bc3c6695fa69f9fd856a866d165a0d"
+      "bytes": 65004,
+      "hash": "sha256:1bb16a0f2ce9adb5ad5a4fc4c55f0d5fb7837e620de0e940c741e0a826c00cd8"
+    },
+    {
+      "name": "ohqs-v1-five-module-packs-json",
+      "title": "OHQS v1 Live 5-Module Trade Packs (JSON)",
+      "description": "16 published 5-module OHQS v1 trade packs with bilingual material-system variants, media/photo prompts, site measurements, scope items, questions, and exclusions.",
+      "path": "data/ohqs_v1_five_module_packs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "bytes": 413196,
+      "hash": "sha256:260750cde0b0df0daa1db1c979de9d6749f722a2edbaaed9cb859e8eaf85b04c"
+    },
+    {
+      "name": "ohqs-v1-five-module-packs-csv",
+      "title": "OHQS v1 Live 5-Module Trade Packs Summary (CSV)",
+      "description": "Summary metrics across the 16 published 5-module OHQS v1 trade packs.",
+      "path": "data/ohqs_v1_five_module_packs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "bytes": 1846,
+      "hash": "sha256:9943898fc2343abf7d46a5e0fef9d89e24b7354b63e61dd41015d02b5b4b55ff"
+    },
+    {
+      "name": "ohqs-v1-five-module-packs-jsonl",
+      "title": "OHQS v1 Live 5-Module Trade Packs (JSONL)",
+      "description": "Line-delimited JSON records for the 16 published 5-module OHQS v1 trade packs.",
+      "path": "data/ohqs_v1_five_module_packs.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "bytes": 314564,
+      "hash": "sha256:18dc60719814a663a5a1be0e74ee312cf05463e867f09873e47d412630d8e821"
     }
-  ]
+  ],
+  "description": "Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets: 47 OHQS v1 scope packs, 16 live 5-module trade packs, 372 dated .gov references, 22 flagship municipal permit overlays, 46-jurisdiction Census building permits, and OpenAPI 3.0.3 catalog spec."
 }
