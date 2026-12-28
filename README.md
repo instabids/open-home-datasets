@@ -32,7 +32,7 @@ configs:
 
 Structured, dated, primary-source open datasets for U.S. residential construction, remodeling scope standardization, municipal permit overlays, and building-permit activity. Compiled and maintained openly by **InstaBids Labs, Inc.** ([instabids.ai](https://instabids.ai)) under **CC BY 4.0**.
 
-## Dataset Tables (`v1.2.0`)
+## Dataset Tables (`v1.2.1`)
 
 | File | Rows | Description | Primary Source / Reference |
 |---|---:|---|---|
@@ -52,9 +52,26 @@ Structured, dated, primary-source open datasets for U.S. residential constructio
 - **Zero price estimates or PII:** These tables contain zero project pricing estimates, zero contractor credential ratings, and zero customer personal information.
 - **OpenAPI specification:** [`openapi/instabids-open-data.openapi.json`](openapi/instabids-open-data.openapi.json) documents the read-only public JSON endpoints (`index.json`, `mcp.json`, `contractor-bid-sheet-builder/data.json`, and `state-of-us-home-projects-2027/data.json`).
 
+## Data-Journalist & Economist Query Pack
+
+Run ready-made **DuckDB SQL**, **SQLite** (Python stdlib), and **Python / `pandas`** queries from [`examples/`](examples/README.md):
+
+```bash
+# Zero-download 1-line DuckDB query over HTTPS
+duckdb -c "SELECT state, city, COUNT(*) AS overlays FROM read_csv_auto('https://raw.githubusercontent.com/instabids/open-home-datasets/main/data/ohqs_v1_city_overlays.csv') GROUP BY 1, 2 ORDER BY 3 DESC;"
+
+# Zero-dependency SQLite query runner (Python stdlib)
+python3 examples/run_sqlite_examples.py
+
+# Python / pandas summary script
+python3 examples/analyze_pandas.py
+```
+
 ## Machine-Readable Manifests
 
-- **Frictionless Data Package (`v1.2.0`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
+- **Frictionless Data Package (`v1.2.1`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
+- **Citation Metadata (CFF 1.2.0):** [`CITATION.cff`](CITATION.cff)
+- **Contribution Guidelines:** [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - **Kaggle Metadata:** [`dataset-metadata.json`](dataset-metadata.json)
 - **Context7 Manifest:** [`context7.json`](context7.json)
 

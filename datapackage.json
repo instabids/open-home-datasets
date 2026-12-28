@@ -1,7 +1,7 @@
 {
   "name": "instabids-open-home-datasets",
   "title": "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Open Datasets",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "licenses": [
     {
       "name": "CC-BY-4.0",

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "U.S. Residential Home Projects & Open Home Quote Standard (OHQS v1) Datasets"
+message: "If you use these datasets in journalism, research, benchmarks, or software, please cite them as below."
+type: dataset
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+repository-code: "https://github.com/instabids/open-home-datasets"
+url: "https://instabids.ai/us/research/state-of-us-home-projects-2027"
+license: "CC-BY-4.0"
+version: "1.2.1"
+date-released: "2026-12-28"
+keywords:
+  - "open-home-quote-standard"
+  - "ohqs"
+  - "residential-construction"
+  - "building-permits"
+  - "us-census"
+  - "municipal-permit-overlays"
+  - "open-data"
+  - "home-improvement"
+abstract: >-
+  Dated, primary-source CC BY 4.0 U.S. residential home-project open datasets maintained by
+  InstaBids Labs, Inc., including 47 bilingual OHQS v1 scope packs, 16 live 5-module trade
+  packs, 372 dated HTTPS .gov references, 22 flagship municipal permit overlays with SHA-256
+  capture hashes and public disclaimers, 46-jurisdiction U.S. Census 2025 building permits,
+  and an OpenAPI 3.0.3 catalog specification.

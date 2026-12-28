@@ -14,3 +14,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 tests/validate_datasets.py
+      - run: python3 examples/run_sqlite_examples.py
+      - run: python3 examples/analyze_pandas.py

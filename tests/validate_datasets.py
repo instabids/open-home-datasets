@@ -35,7 +35,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.2.0"
+    assert dp["version"] == "1.2.1"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -118,7 +118,15 @@ def main() -> int:
     km = json.loads((ROOT / "dataset-metadata.json").read_text(encoding="utf-8"))
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
-    print("OPEN_DATASETS_VALIDATED forms=47 five_module_packs=16 gov_packs=44 gov_sources=372 city_overlays=22 jurisdictions=46 openapi_paths=4")
+    cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    assert "cff-version: 1.2.0" in cff and 'version: "1.2.1"' in cff and "CC-BY-4.0" in cff
+    assert (ROOT / "CONTRIBUTING.md").is_file()
+    assert (ROOT / "examples/queries_duckdb.sql").is_file()
+    assert (ROOT / "examples/queries_sqlite.sql").is_file()
+    assert (ROOT / "examples/run_sqlite_examples.py").is_file()
+    assert (ROOT / "examples/analyze_pandas.py").is_file()
+
+    print("OPEN_DATASETS_VALIDATED forms=47 five_module_packs=16 gov_packs=44 gov_sources=372 city_overlays=22 jurisdictions=46 openapi_paths=4 cff=1.2.1")
     return 0
 
 
