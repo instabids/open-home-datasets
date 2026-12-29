@@ -24,7 +24,7 @@ def run_with_pandas() -> None:
     print("\n=== Published Flagship Municipal Permit Overlays by City (77 total across 45 states + DC) ===")
     print(overlays.groupby(["state", "city"])["overlay_id"].count().reset_index(name="overlays").sort_values(["overlays", "state"], ascending=[False, True]).to_string(index=False))
 
-    print("\n=== Published 5-Module Trade Packs Summary (126 live packs) ===")
+    print("\n=== Published 5-Module Trade Packs Summary (150 live packs) ===")
     print(five_mod[["pack_id", "variants_count", "photos_count", "site_measurements_count", "scope_items_count", "exclusions_count"]].to_string(index=False))
 
 
