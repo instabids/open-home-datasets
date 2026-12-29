@@ -70,6 +70,7 @@ python3 examples/analyze_pandas.py
 ## Machine-Readable Manifests
 
 - **Frictionless Data Package (`v1.19.0`):** [`datapackage.json`](datapackage.json) (13 resources with exact byte lengths and SHA-256 digests)
+- **Live Open Data Index (`instabids.ai`):** [instabids.ai/us/data-index.json](https://instabids.ai/us/data-index.json) (20 public JSON + 20 CSV + 19 MCP + 7 embed endpoints) · [instabids.ai/llms.txt](https://instabids.ai/llms.txt)
 - **Live Atom Feed (`instabids.ai`):** [instabids.ai/us/feed.xml](https://instabids.ai/us/feed.xml) (500 Atom entries + WebSub hub)
 - **Citation Metadata (CFF 1.2.0):** [`CITATION.cff`](CITATION.cff)
 - **Contribution Guidelines:** [`CONTRIBUTING.md`](CONTRIBUTING.md)
