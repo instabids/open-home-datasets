@@ -1,4 +1,4 @@
--- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.21.0)
+-- DuckDB 1-line analytical queries for instabids/open-home-datasets (v1.22.0)
 -- Run locally from repo root: duckdb -c "<query>"
 -- Or query directly over HTTPS from GitHub raw URLs!
 
@@ -23,7 +23,7 @@ GROUP BY pack_id
 ORDER BY gov_source_count DESC, pack_id
 LIMIT 10;
 
--- 4. Published 5-Module Trade Packs complexity profile (173 live 5-module packs)
+-- 4. Published 5-Module Trade Packs complexity profile (250 live 5-module packs)
 SELECT pack_id, trade_public_slug, variants_count, photos_count,
        site_measurements_count, scope_items_count, exclusions_count
 FROM read_csv_auto('data/ohqs_v1_five_module_packs.csv')

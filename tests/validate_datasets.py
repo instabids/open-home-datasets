@@ -35,7 +35,7 @@ def assert_https_official_overlay(url: str) -> None:
 
 def main() -> int:
     dp = json.loads((ROOT / "datapackage.json").read_text(encoding="utf-8"))
-    assert dp["version"] == "1.21.0"
+    assert dp["version"] == "1.22.0"
     assert len(dp["resources"]) == 13
     names = [r["name"] for r in dp["resources"]]
     assert len(names) == len(set(names)), "Duplicate resource names in datapackage.json"
@@ -48,7 +48,7 @@ def main() -> int:
 
     with (ROOT / "data/ohqs_v1_forms_catalog.csv").open(encoding="utf-8") as f:
         forms = list(csv.DictReader(f))
-    assert len(forms) == 175
+    assert len(forms) == 250
     for row in forms:
         assert row["complexity_tier"] in {"light", "standard", "heavy"}
         assert row["permit_relevance"] in {"none", "conditional", "typical"}
@@ -57,7 +57,7 @@ def main() -> int:
         for line in (ROOT / "data/ohqs_v1_forms_catalog.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(forms_jsonl) == 175
+    assert len(forms_jsonl) == 250
     for rec in forms_jsonl:
         assert rec.get("complexity_tier") in {"light", "standard", "heavy"}
         assert rec.get("permit_relevance") in {"none", "conditional", "typical"}
@@ -107,7 +107,7 @@ def main() -> int:
     assert {r["overlay_id"] for r in co_csv} == {o["overlay_id"] for o in co["overlays"]}
     assert {r["overlay_id"] for r in co_jsonl} == {o["overlay_id"] for o in co["overlays"]}
 
-    # Validate 173 published 5-module trade packs (JSON + CSV + JSONL parity + P0 physical safety)
+    # Validate 250 published 5-module trade packs (JSON + CSV + JSONL parity + P0 physical safety)
     fm_raw = (ROOT / "data/ohqs_v1_five_module_packs.json").read_text(encoding="utf-8")
     assert not re.findall(r"\$\d[\d,\.]*", fm_raw), "Dollar figure found in 5-module packs"
     unsafe_media = re.compile(
@@ -130,16 +130,16 @@ def main() -> int:
     assert "never step into standing water near outlets or appliances" in fm_raw
     assert "never open the panel door" in fm_raw
     fm = json.loads(fm_raw)
-    assert fm["total_packs"] == 173 and len(fm["packs"]) == 173
+    assert fm["total_packs"] == 250 and len(fm["packs"]) == 250
     with (ROOT / "data/ohqs_v1_five_module_packs.csv").open(encoding="utf-8") as f:
         fm_csv = list(csv.DictReader(f))
-    assert len(fm_csv) == 173
+    assert len(fm_csv) == 250
     fm_jsonl = [
         json.loads(line)
         for line in (ROOT / "data/ohqs_v1_five_module_packs.jsonl").read_text(encoding="utf-8").splitlines()
         if line.strip()
     ]
-    assert len(fm_jsonl) == 173
+    assert len(fm_jsonl) == 250
     assert {r["pack_id"] for r in fm_csv} == {p["pack_id"] for p in fm["packs"]}
     assert {r["pack_id"] for r in fm_jsonl} == {p["pack_id"] for p in fm["packs"]}
 
@@ -157,14 +157,14 @@ def main() -> int:
     assert km["licenses"][0]["name"] == "CC-BY-4.0"
 
     cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
-    assert "cff-version: 1.2.0" in cff and 'version: "1.21.0"' in cff and "CC-BY-4.0" in cff
+    assert "cff-version: 1.2.0" in cff and 'version: "1.22.0"' in cff and "CC-BY-4.0" in cff
     assert (ROOT / "CONTRIBUTING.md").is_file()
     assert (ROOT / "examples/queries_duckdb.sql").is_file()
     assert (ROOT / "examples/queries_sqlite.sql").is_file()
     assert (ROOT / "examples/run_sqlite_examples.py").is_file()
     assert (ROOT / "examples/analyze_pandas.py").is_file()
 
-    print("OPEN_DATASETS_VALIDATED forms=175 five_module_packs=173 gov_packs=44 gov_sources=372 city_overlays=77 cities=63 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.21.0")
+    print("OPEN_DATASETS_VALIDATED forms=250 five_module_packs=250 gov_packs=44 gov_sources=372 city_overlays=77 cities=63 jurisdictions_overlays=46 jurisdictions_census=46 openapi_paths=4 cff=1.22.0")
     return 0
 
 
